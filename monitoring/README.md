@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Solothurn: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-11-30 06:38 UTC, Solothurn: Systematische Sammlung (bgs.so.ch): 100 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 152 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-01 06:42 UTC, Solothurn: Systematische Sammlung (bgs.so.ch): 63 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 148 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Solothurn: Systematische Sammlung (bgs.so.ch)](https://bgs.so.ch/) | `<act>/` | täglich | 2026-11-30 06:38 UTC | keine Änderung | beobachtet |
+| [Solothurn: Systematische Sammlung (bgs.so.ch)](https://bgs.so.ch/) | `<act>/` | täglich | 2026-12-01 06:42 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-01 06:41](checks/2026-12.md#ch-lexwork-solothurn-20261201t064100z) | lexwork-solothurn | 63 | 0 | 0 | 0 | 148 (0) | keine Änderung | — |
 | [2026-11-30 06:36](checks/2026-11.md#ch-lexwork-solothurn-20261130t063637z) | lexwork-solothurn | 100 | 0 | 0 | 0 | 152 (0) | keine Änderung | — |
 | [2026-11-29 06:25](checks/2026-11.md#ch-lexwork-solothurn-20261129t062530z) | lexwork-solothurn | 203 | 0 | 0 | 0 | 151 (0) | keine Änderung | — |
 | [2026-11-28 08:06](checks/2026-11.md#ch-lexwork-solothurn-20261128t080605z) | lexwork-solothurn | 171 | 0 | 0 | 0 | 148 (0) | keine Änderung | — |
