@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T07:03:42Z",
+ "generated": "2026-12-02T06:37:00Z",
  "latest": {
   "lexwork-solothurn|switzerland/solothurn/acts": {
    "attempt": 1,
@@ -23,13 +23,13 @@
     "repo": 385,
     "source_in_scope": 385
    },
-   "check_id": "ch-lexwork-solothurn-20261201T064100Z",
+   "check_id": "ch-lexwork-solothurn-20261202T061527Z",
    "commits": null,
    "corpus": "switzerland/solothurn/acts",
    "error": null,
-   "finished": "2026-12-01T06:42:23Z",
+   "finished": "2026-12-02T06:16:46Z",
    "flags": [],
-   "gap": 148,
+   "gap": 149,
    "note": "bgs.so.ch: index of 540 acts (540 in force); held 385; 0 in force and in scope not held yet, 7 out of scope (land-use plans, concessions, directives, forms: as the builder), 148 published only as PDF; 55 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -47,7 +47,7 @@
    },
    "snapshot": "540 entries, 540 in force (bgs.so.ch)",
    "source": "lexwork-solothurn",
-   "started": "2026-12-01T06:41:00Z",
+   "started": "2026-12-02T06:15:27Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -68,7 +68,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 55,
-    "versions_checked": 201,
+    "versions_checked": 161,
     "versions_differ": 0
    }
   }
