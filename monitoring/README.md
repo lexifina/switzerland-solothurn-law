@@ -6,18 +6,26 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Solothurn: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-10 00:34 UTC, Solothurn: Systematische Sammlung (bgs.so.ch): 63 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 148 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-11 15:06 UTC, Solothurn: Systematische Sammlung (bgs.so.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Solothurn: Systematische Sammlung (bgs.so.ch)](https://bgs.so.ch/) | `<act>/` | täglich | 2026-12-10 00:34 UTC | keine Änderung | beobachtet |
+| [Solothurn: Systematische Sammlung (bgs.so.ch)](https://bgs.so.ch/) | `<act>/` | täglich | 2026-12-10 00:34 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:06](checks/2026-12.md#ch-lexwork-solothurn-20261211t150648z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 14:07](checks/2026-12.md#ch-lexwork-solothurn-20261211t140705z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 13:07](checks/2026-12.md#ch-lexwork-solothurn-20261211t130708z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 12:07](checks/2026-12.md#ch-lexwork-solothurn-20261211t120738z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 11:21](checks/2026-12.md#ch-lexwork-solothurn-20261211t112149z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 10:06](checks/2026-12.md#ch-lexwork-solothurn-20261211t100655z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 09:06](checks/2026-12.md#ch-lexwork-solothurn-20261211t090655z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 05:29](checks/2026-12.md#ch-lexwork-solothurn-20261211t052929z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-10 00:32](checks/2026-12.md#ch-lexwork-solothurn-20261210t003257z) | lexwork-solothurn | 63 | 0 | 0 | 0 | 148 (0) | keine Änderung | — |
 | [2026-12-09 16:04](checks/2026-12.md#ch-lexwork-solothurn-20261209t160407z) | lexwork-solothurn | 63 | 0 | 0 | 0 | 149 (0) | keine Änderung | — |
 | [2026-12-08 06:09](checks/2026-12.md#ch-lexwork-solothurn-20261208t060904z) | lexwork-solothurn | 65 | 0 | 0 | 0 | 150 (0) | keine Änderung | — |
