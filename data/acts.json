@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "111-1-kv",
-   "path": "111-1-kv",
+   "path": "1/111-1-kv",
    "id": null,
    "eli": null,
    "title": "Verfassung des Kantons Solothurn",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "111-31-publikationsgesetz-pug",
-   "path": "111-31-publikationsgesetz-pug",
+   "path": "1/111-31-publikationsgesetz-pug",
    "id": "GS GS 2018, 4",
    "eli": null,
    "title": "Gesetz über die amtlichen Publikationsorgane",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "112-11-burgerrechtsgesetz",
-   "path": "112-11-burgerrechtsgesetz",
+   "path": "1/112-11-burgerrechtsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Kantons- und Gemeindebürgerrecht",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "113-111-gpr",
-   "path": "113-111-gpr",
+   "path": "1/113-111-gpr",
    "id": null,
    "eli": null,
    "title": "Gesetz über die politischen Rechte",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "114-1-infodg",
-   "path": "114-1-infodg",
+   "path": "1/114-1-infodg",
    "id": null,
    "eli": null,
    "title": "Informations- und Datenschutzgesetz",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "114-3-gesp",
-   "path": "114-3-gesp",
+   "path": "1/114-3-gesp",
    "id": "GS GS 2014, 59",
    "eli": null,
    "title": "Gesetz über die Einwohnerregister- und die Stimmregisterplattform",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "114-5-auslagerungsgesetz-ausg",
-   "path": "114-5-auslagerungsgesetz-ausg",
+   "path": "1/114-5-auslagerungsgesetz-ausg",
    "id": "GS GS 2025, 3",
    "eli": null,
    "title": "Gesetz über die Auslagerung von Informatikdienstleistungen",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "115-1-wov-g",
-   "path": "115-1-wov-g",
+   "path": "1/115-1-wov-g",
    "id": null,
    "eli": null,
    "title": "Gesetz über die wirkungsorientierte Verwaltungsführung",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "116-1-behopg",
-   "path": "116-1-behopg",
+   "path": "1/116-1-behopg",
    "id": "GS GS 2020, 20",
    "eli": null,
    "title": "Gesetz über das Behördenportal",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "121-1",
-   "path": "121-1",
+   "path": "1/121-1",
    "id": null,
    "eli": null,
    "title": "Kantonsratsgesetz",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "122-51",
-   "path": "122-51",
+   "path": "1/122-51",
    "id": "GS GS 101, 12",
    "eli": null,
    "title": "Archivgesetz",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "122-111-regierungs-und-verwaltungsorganisationsgesetz-rvog",
-   "path": "122-111-regierungs-und-verwaltungsorganisationsgesetz-rvog",
+   "path": "1/122-111-regierungs-und-verwaltungsorganisationsgesetz-rvog",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Organisation des Regierungsrates und der Verwaltung",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "122-131-delegationsgesetz",
-   "path": "122-131-delegationsgesetz",
+   "path": "1/122-131-delegationsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Delegation von Verwaltungsbefugnissen",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "122-151-katastrophengesetz",
-   "path": "122-151-katastrophengesetz",
+   "path": "1/122-151-katastrophengesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über Massnahmen für den Fall von Katastrophen und kriegerischen Ereignissen",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "124-11-verwaltungsrechtspflegegesetz",
-   "path": "124-11-verwaltungsrechtspflegegesetz",
+   "path": "1/124-11-verwaltungsrechtspflegegesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Rechtsschutz in Verwaltungssachen",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "124-21-verantwortlichkeitsgesetz",
-   "path": "124-21-verantwortlichkeitsgesetz",
+   "path": "1/124-21-verantwortlichkeitsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "125-12-go",
-   "path": "125-12-go",
+   "path": "1/125-12-go",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Gerichtsorganisation",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "126-1",
-   "path": "126-1",
+   "path": "1/126-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Staatspersonal",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "126-581-pkg",
-   "path": "126-581-pkg",
+   "path": "1/126-581-pkg",
    "id": "GS GS 2014, 47",
    "eli": null,
    "title": "Gesetz über die Pensionskasse Kanton Solothurn",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "126-583-rrg",
-   "path": "126-583-rrg",
+   "path": "1/126-583-rrg",
    "id": "GS GS 2015, 58",
    "eli": null,
    "title": "Gesetz über das Ruhegehalt des Regierungsrates",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "127-10-anwaltsgesetz-anwg",
-   "path": "127-10-anwaltsgesetz-anwg",
+   "path": "1/127-10-anwaltsgesetz-anwg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Rechtsanwälte und Rechtsanwältinnen",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "131-1-gg",
-   "path": "131-1-gg",
+   "path": "1/131-1-gg",
    "id": null,
    "eli": null,
    "title": "Gemeindegesetz",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "131-73-finanz-und-lastenausgleichsgesetz-filag-eg",
-   "path": "131-73-finanz-und-lastenausgleichsgesetz-filag-eg",
+   "path": "1/131-73-finanz-und-lastenausgleichsgesetz-filag-eg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Finanz- und Lastenausgleich der Einwohnergemeinden",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "131-74-fiag-kg",
-   "path": "131-74-fiag-kg",
+   "path": "1/131-74-fiag-kg",
    "id": "GS GS 2019, 4",
    "eli": null,
    "title": "Gesetz über den Finanzausgleich der Kirchgemeinden",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "211-1",
-   "path": "211-1",
+   "path": "2/211-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "212-431-eg-bewg",
-   "path": "212-431-eg-bewg",
+   "path": "2/212-431-eg-bewg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "311-1",
-   "path": "311-1",
+   "path": "3/311-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "323-1-eg-zeugsg",
-   "path": "323-1-eg-zeugsg",
+   "path": "3/323-1-eg-zeugsg",
    "id": "GS GS 2015, 60",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den ausserprozessualen Zeugenschutz",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "331-11-juvg",
-   "path": "331-11-juvg",
+   "path": "3/331-11-juvg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Justizvollzug",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "413-111-vsg",
-   "path": "413-111-vsg",
+   "path": "4/413-111-vsg",
    "id": null,
    "eli": null,
    "title": "Volksschulgesetz",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "414-11",
-   "path": "414-11",
+   "path": "4/414-11",
    "id": null,
    "eli": null,
    "title": "Mittelschulgesetz",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "414-131",
-   "path": "414-131",
+   "path": "4/414-131",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Fachmittelschule",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "415-211-fhg",
-   "path": "415-211-fhg",
+   "path": "4/415-211-fhg",
    "id": "GS GS 102, 264",
    "eli": null,
    "title": "Fachhochschulgesetz",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "416-111-gbb",
-   "path": "416-111-gbb",
+   "path": "4/416-111-gbb",
    "id": "GS GS 103, 97",
    "eli": null,
    "title": "Gesetz über die Berufsbildung",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "416-961",
-   "path": "416-961",
+   "path": "4/416-961",
    "id": "GS GS 90, 122",
    "eli": null,
    "title": "Gesetz über die Beteiligung an der interkantonalen Trägerschaft des Heilpädagogischen Seminars Zürich",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "419-11-stipendiengesetz",
-   "path": "419-11-stipendiengesetz",
+   "path": "4/419-11-stipendiengesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über Ausbildungsbeiträge",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "423-581-1",
-   "path": "423-581-1",
+   "path": "4/423-581-1",
    "id": "GS GS 66, 910",
    "eli": null,
    "title": "Gesetz über die staatliche Besoldungsreform",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "423-581-2",
-   "path": "423-581-2",
+   "path": "4/423-581-2",
    "id": "GS GS 77, 61",
    "eli": null,
    "title": "Gesetz über die Änderung des Gesetzes vom 29. März 1925 über die Beteiligung des Staates an der Roth-Stiftung des Kantons Solothurn und des Gesetzes vom 29. August 1909 über die Kantonsschule, die landwirtschaftliche Winterschule und die Fortbildungsschulen",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "431-11",
-   "path": "431-11",
+   "path": "4/431-11",
    "id": "GS GS 84, 44",
    "eli": null,
    "title": "Gesetz über Kulturförderung",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "511-11",
-   "path": "511-11",
+   "path": "5/511-11",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Kantonspolizei",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "512-41-ruhetagsgesetz-rtg",
-   "path": "512-41-ruhetagsgesetz-rtg",
+   "path": "5/512-41-ruhetagsgesetz-rtg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die öffentlichen Ruhetage",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "521-1-eg-mw",
-   "path": "521-1-eg-mw",
+   "path": "5/521-1-eg-mw",
    "id": "GS GS 2020, 3",
    "eli": null,
    "title": "Einführungsgesetz über die Militärgesetzgebung und die Wehrpflichtersatzabgabe",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "531-1-eg-bzg",
-   "path": "531-1-eg-bzg",
+   "path": "5/531-1-eg-bzg",
    "id": "GS GS 100, 75",
    "eli": null,
    "title": "Einführungsgesetz zur eidgenössischen Bevölkerungsschutz- und Zivilschutzgesetzgebung",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "614-11-steuergesetz",
-   "path": "614-11-steuergesetz",
+   "path": "6/614-11-steuergesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Staats- und Gemeindesteuern",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "614-51",
-   "path": "614-51",
+   "path": "6/614-51",
    "id": "GS GS 89, 193",
    "eli": null,
    "title": "Gesetz über die Billettsteuer",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "614-61",
-   "path": "614-61",
+   "path": "6/614-61",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Steuern und Gebühren für Motorfahrzeuge und Fahrräder",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "614-71-hundegesetz",
-   "path": "614-71-hundegesetz",
+   "path": "6/614-71-hundegesetz",
    "id": "GS GS 101, 197",
    "eli": null,
    "title": "Gesetz über das Halten von Hunden",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "614-81",
-   "path": "614-81",
+   "path": "6/614-81",
    "id": "GS GS 88, 464",
    "eli": null,
    "title": "Gesetz über die Schiffssteuer",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "617-11",
-   "path": "617-11",
+   "path": "6/617-11",
    "id": "GS GS 93, 342",
    "eli": null,
    "title": "Gesetz über die Privatisierung der Solothurner Kantonalbank",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "618-111-gebaudeversicherungsgesetz-gvg",
-   "path": "618-111-gebaudeversicherungsgesetz-gvg",
+   "path": "6/618-111-gebaudeversicherungsgesetz-gvg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Gebäudeversicherung, den Brandschutz und die Elementarschadenprävention, die Feuerwehr und den Elementarschadenfonds",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "625-11-fig",
-   "path": "625-11-fig",
+   "path": "6/625-11-fig",
    "id": "GS GS 103, 17",
    "eli": null,
    "title": "Fischereigesetz",
@@ -1073,7 +1073,7 @@
   },
   {
    "slug": "626-11-jag",
-   "path": "626-11-jag",
+   "path": "6/626-11-jag",
    "id": null,
    "eli": null,
    "title": "Jagdgesetz",
@@ -1094,7 +1094,7 @@
   },
   {
    "slug": "711-1-pbg",
-   "path": "711-1-pbg",
+   "path": "7/711-1-pbg",
    "id": null,
    "eli": null,
    "title": "Planungs- und Baugesetz",
@@ -1115,7 +1115,7 @@
   },
   {
    "slug": "711-18-planungsausgleichsgesetz-pag",
-   "path": "711-18-planungsausgleichsgesetz-pag",
+   "path": "7/711-18-planungsausgleichsgesetz-pag",
    "id": "GS GS 2018, 3",
    "eli": null,
    "title": "Gesetz über den Ausgleich raumplanungsbedingter Vor- und Nachteile",
@@ -1136,7 +1136,7 @@
   },
   {
    "slug": "711-27-geoig",
-   "path": "711-27-geoig",
+   "path": "7/711-27-geoig",
    "id": "GS GS 2013, 28",
    "eli": null,
    "title": "Geoinformationsgesetz",
@@ -1157,7 +1157,7 @@
   },
   {
    "slug": "712-15-gwba",
-   "path": "712-15-gwba",
+   "path": "7/712-15-gwba",
    "id": "GS GS 104, 34",
    "eli": null,
    "title": "Gesetz über Wasser, Boden und Abfall",
@@ -1178,7 +1178,7 @@
   },
   {
    "slug": "712-921",
-   "path": "712-921",
+   "path": "7/712-921",
    "id": "GS GS 84, 180",
    "eli": null,
    "title": "Gesetz über die Schaffung einer Ölwehr im Kanton Solothurn",
@@ -1199,7 +1199,7 @@
   },
   {
    "slug": "721-54-subg",
-   "path": "721-54-subg",
+   "path": "7/721-54-subg",
    "id": null,
    "eli": null,
    "title": "Submissionsgesetz",
@@ -1220,7 +1220,7 @@
   },
   {
    "slug": "725-11",
-   "path": "725-11",
+   "path": "7/725-11",
    "id": null,
    "eli": null,
    "title": "Strassengesetz",
@@ -1241,7 +1241,7 @@
   },
   {
    "slug": "725-21",
-   "path": "725-21",
+   "path": "7/725-21",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Nationalstrassen",
@@ -1262,7 +1262,7 @@
   },
   {
    "slug": "732-1-ovg",
-   "path": "732-1-ovg",
+   "path": "7/732-1-ovg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den öffentlichen Verkehr",
@@ -1283,7 +1283,7 @@
   },
   {
    "slug": "811-11-gesg",
-   "path": "811-11-gesg",
+   "path": "8/811-11-gesg",
    "id": null,
    "eli": null,
    "title": "Gesundheitsgesetz",
@@ -1304,7 +1304,7 @@
   },
   {
    "slug": "811-17-eg-ausbildungsfordergesetz-pflege",
-   "path": "811-17-eg-ausbildungsfordergesetz-pflege",
+   "path": "8/811-17-eg-ausbildungsfordergesetz-pflege",
    "id": "GS GS 2024, 13",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege",
@@ -1325,7 +1325,7 @@
   },
   {
    "slug": "812-1-eg-usg",
-   "path": "812-1-eg-usg",
+   "path": "8/812-1-eg-usg",
    "id": "GS GS 2017, 34",
    "eli": null,
    "title": "Einführungsgesetz zum Vollzug der eidgenössischen Umweltschutzgesetzgebung und weiterer Erlasse",
@@ -1346,7 +1346,7 @@
   },
   {
    "slug": "817-11-spig",
-   "path": "817-11-spig",
+   "path": "8/817-11-spig",
    "id": null,
    "eli": null,
    "title": "Spitalgesetz",
@@ -1367,7 +1367,7 @@
   },
   {
    "slug": "831-1-sg",
-   "path": "831-1-sg",
+   "path": "8/831-1-sg",
    "id": null,
    "eli": null,
    "title": "Sozialgesetz",
@@ -1388,7 +1388,7 @@
   },
   {
    "slug": "836-11",
-   "path": "836-11",
+   "path": "8/836-11",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Massnahmen zur Förderung des Wohnungsbaues",
@@ -1409,7 +1409,7 @@
   },
   {
    "slug": "837-536-1-slfg",
-   "path": "837-536-1-slfg",
+   "path": "8/837-536-1-slfg",
    "id": "GS GS 2020, 53",
    "eli": null,
    "title": "Gesetz über die Swisslos-Fonds",
@@ -1430,7 +1430,7 @@
   },
   {
    "slug": "921-11",
-   "path": "921-11",
+   "path": "9/921-11",
    "id": null,
    "eli": null,
    "title": "Landwirtschaftsgesetz",
@@ -1451,7 +1451,7 @@
   },
   {
    "slug": "931-11",
-   "path": "931-11",
+   "path": "9/931-11",
    "id": null,
    "eli": null,
    "title": "Waldgesetz",
@@ -1472,7 +1472,7 @@
   },
   {
    "slug": "940-11-wag",
-   "path": "940-11-wag",
+   "path": "9/940-11-wag",
    "id": "GS GS 2015, 57",
    "eli": null,
    "title": "Wirtschafts- und Arbeitsgesetz",
@@ -1493,7 +1493,7 @@
   },
   {
    "slug": "940-20-covid-19-hartefallgesetz",
-   "path": "940-20-covid-19-hartefallgesetz",
+   "path": "9/940-20-covid-19-hartefallgesetz",
    "id": "GS GS 2022, 1",
    "eli": null,
    "title": "Gesetz über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19",
@@ -1514,7 +1514,7 @@
   },
   {
    "slug": "941-21",
-   "path": "941-21",
+   "path": "9/941-21",
    "id": null,
    "eli": null,
    "title": "Energiegesetz",
@@ -1535,7 +1535,7 @@
   },
   {
    "slug": "111-32-publikationsverordnung-puv",
-   "path": "111-32-publikationsverordnung-puv",
+   "path": "1/111-32-publikationsverordnung-puv",
    "id": "GS GS 2018, 15",
    "eli": null,
    "title": "Verordnung über die amtlichen Publikationsorgane",
@@ -1556,7 +1556,7 @@
   },
   {
    "slug": "112-12-burgerrechtsverordnung",
-   "path": "112-12-burgerrechtsverordnung",
+   "path": "1/112-12-burgerrechtsverordnung",
    "id": "GS GS 101, 233",
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über das Kantons- und Gemeindebürgerrecht",
@@ -1577,7 +1577,7 @@
   },
   {
    "slug": "113-112-vpr",
-   "path": "113-112-vpr",
+   "path": "1/113-112-vpr",
    "id": null,
    "eli": null,
    "title": "Verordnung über die politischen Rechte",
@@ -1598,7 +1598,7 @@
   },
   {
    "slug": "113-114",
-   "path": "113-114",
+   "path": "1/113-114",
    "id": "GS GS 2015, 24",
    "eli": null,
    "title": "Verordnung über Abstimmungs- und Wahlplakate",
@@ -1619,7 +1619,7 @@
   },
   {
    "slug": "114-4-vesp",
-   "path": "114-4-vesp",
+   "path": "1/114-4-vesp",
    "id": "GS GS 2015, 55",
    "eli": null,
    "title": "Verordnung zum Gesetz über die Einwohnerregister- und die Stimmregisterplattform",
@@ -1640,7 +1640,7 @@
   },
   {
    "slug": "115-11-wov-vo",
-   "path": "115-11-wov-vo",
+   "path": "1/115-11-wov-vo",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die wirkungsorientierte Verwaltungsführung",
@@ -1661,7 +1661,7 @@
   },
   {
    "slug": "116-2-behopv",
-   "path": "116-2-behopv",
+   "path": "1/116-2-behopv",
    "id": "GS GS 2020, 44",
    "eli": null,
    "title": "Verordnung über das Behördenportal",
@@ -1682,7 +1682,7 @@
   },
   {
    "slug": "121-2",
-   "path": "121-2",
+   "path": "1/121-2",
    "id": null,
    "eli": null,
    "title": "Geschäftsreglement des Kantonsrates von Solothurn",
@@ -1703,7 +1703,7 @@
   },
   {
    "slug": "121-251",
-   "path": "121-251",
+   "path": "1/121-251",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Fraktionsbeiträge",
@@ -1724,7 +1724,7 @@
   },
   {
    "slug": "122-112-rvov",
-   "path": "122-112-rvov",
+   "path": "1/122-112-rvov",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Organisation des Regierungsrates und der Verwaltung",
@@ -1745,7 +1745,7 @@
   },
   {
    "slug": "122-132",
-   "path": "122-132",
+   "path": "1/122-132",
    "id": "GS GS 95, 107",
    "eli": null,
    "title": "Verordnung über die Delegation von Verwaltungsbefugnissen",
@@ -1766,7 +1766,7 @@
   },
   {
    "slug": "122-152",
-   "path": "122-152",
+   "path": "1/122-152",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Katastrophengesetz",
@@ -1787,7 +1787,7 @@
   },
   {
    "slug": "122-218",
-   "path": "122-218",
+   "path": "1/122-218",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen",
@@ -1808,7 +1808,7 @@
   },
   {
    "slug": "122-511-archivvo",
-   "path": "122-511-archivvo",
+   "path": "1/122-511-archivvo",
    "id": "GS GS 101, 182",
    "eli": null,
    "title": "Archivverordnung",
@@ -1829,7 +1829,7 @@
   },
   {
    "slug": "123-21-amtschreibereiverordnung-asv",
-   "path": "123-21-amtschreibereiverordnung-asv",
+   "path": "1/123-21-amtschreibereiverordnung-asv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Geschäftsführung der Amtschreibereien",
@@ -1850,7 +1850,7 @@
   },
   {
    "slug": "123-321-ev-schkg",
-   "path": "123-321-ev-schkg",
+   "path": "1/123-321-ev-schkg",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs sowie des Bundesgesetzes über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts",
@@ -1871,7 +1871,7 @@
   },
   {
    "slug": "124-12-v-elub",
-   "path": "124-12-v-elub",
+   "path": "1/124-12-v-elub",
    "id": "GS GS 2018, 8",
    "eli": null,
    "title": "Verordnung über die elektronische Übermittlung im Verwaltungsverfahren",
@@ -1892,7 +1892,7 @@
   },
   {
    "slug": "124-13",
-   "path": "124-13",
+   "path": "1/124-13",
    "id": "GS GS 2021, 59",
    "eli": null,
    "title": "Verordnung über die Form der Zustellung in Verwaltungssachen",
@@ -1913,7 +1913,7 @@
   },
   {
    "slug": "125-71",
-   "path": "125-71",
+   "path": "1/125-71",
    "id": null,
    "eli": null,
    "title": "Geschäftsreglement des Obergerichts des Kantons Solothurn und der ihm angegliederten Spezialgerichte",
@@ -1934,7 +1934,7 @@
   },
   {
    "slug": "125-81",
-   "path": "125-81",
+   "path": "1/125-81",
    "id": "GS GS 100, 84",
    "eli": null,
    "title": "Haftrichterverordnung",
@@ -1955,7 +1955,7 @@
   },
   {
    "slug": "125-121-vaga",
-   "path": "125-121-vaga",
+   "path": "1/125-121-vaga",
    "id": "GS GS 2024, 49",
    "eli": null,
    "title": "Verordnung über die Aufbewahrung und Archivierung der Gerichtsakten",
@@ -1976,7 +1976,7 @@
   },
   {
    "slug": "125-411",
-   "path": "125-411",
+   "path": "1/125-411",
    "id": "GS GS 101, 127",
    "eli": null,
    "title": "Reglement über die Geschäftsführung und Organisation des Richteramtes Solothurn-Lebern",
@@ -1997,7 +1997,7 @@
   },
   {
    "slug": "125-412",
-   "path": "125-412",
+   "path": "1/125-412",
    "id": "GS GS 101, 131",
    "eli": null,
    "title": "Reglement über die Geschäftsführung und Organisation des Richteramtes Bucheggberg-Wasseramt",
@@ -2018,7 +2018,7 @@
   },
   {
    "slug": "125-413",
-   "path": "125-413",
+   "path": "1/125-413",
    "id": "GS GS 101, 136",
    "eli": null,
    "title": "Reglement über die Geschäftsführung und Organisation des Richteramtes Thal-Gäu",
@@ -2039,7 +2039,7 @@
   },
   {
    "slug": "125-414",
-   "path": "125-414",
+   "path": "1/125-414",
    "id": "GS GS 101, 139",
    "eli": null,
    "title": "Reglement über die Geschäftsführung und Organisation des Richteramtes Olten-Gösgen",
@@ -2060,7 +2060,7 @@
   },
   {
    "slug": "125-415",
-   "path": "125-415",
+   "path": "1/125-415",
    "id": "GS GS 101, 143",
    "eli": null,
    "title": "Reglement über die Geschäftsführung und Organisation des Richteramtes Dorneck-Thierstein",
@@ -2081,7 +2081,7 @@
   },
   {
    "slug": "125-922",
-   "path": "125-922",
+   "path": "1/125-922",
    "id": null,
    "eli": null,
    "title": "Verordnung des Kantonsrates über das Verfahren vor dem Versicherungsgericht und über die Organisation und das Verfahren der Schiedsgerichte in den Sozialversicherungen",
@@ -2102,7 +2102,7 @@
   },
   {
    "slug": "125-932",
-   "path": "125-932",
+   "path": "1/125-932",
    "id": "GS GS 100, 145",
    "eli": null,
    "title": "Geschäftsreglement des kantonalen Steuergerichts",
@@ -2123,7 +2123,7 @@
   },
   {
    "slug": "125-942",
-   "path": "125-942",
+   "path": "1/125-942",
    "id": "GS GS 101, 147",
    "eli": null,
    "title": "Reglement über die Geschäftsführung und Organisation der Kantonalen Schätzungskommission",
@@ -2144,7 +2144,7 @@
   },
   {
    "slug": "126-31-personalrechtsverordnung-prv",
-   "path": "126-31-personalrechtsverordnung-prv",
+   "path": "1/126-31-personalrechtsverordnung-prv",
    "id": "GS GS 102, 133",
    "eli": null,
    "title": "Verordnung über das Personalrecht",
@@ -2165,7 +2165,7 @@
   },
   {
    "slug": "126-51-1",
-   "path": "126-51-1",
+   "path": "1/126-51-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Besoldungen und die Arbeitszeit des Staatspersonals und der Lehrkräfte an kantonalen Schulen",
@@ -2186,7 +2186,7 @@
   },
   {
    "slug": "126-161",
-   "path": "126-161",
+   "path": "1/126-161",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Bearbeitung von Personendaten des Staatspersonals",
@@ -2207,7 +2207,7 @@
   },
   {
    "slug": "126-371-2-lernendenverordnung",
-   "path": "126-371-2-lernendenverordnung",
+   "path": "1/126-371-2-lernendenverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung für Lernende der beruflichen Grundbildung",
@@ -2228,7 +2228,7 @@
   },
   {
    "slug": "126-511-31",
-   "path": "126-511-31",
+   "path": "1/126-511-31",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Sitzungsgelder und die Sitzungspauschalen",
@@ -2249,7 +2249,7 @@
   },
   {
    "slug": "126-511-329-4",
-   "path": "126-511-329-4",
+   "path": "1/126-511-329-4",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Entschädigung der für die Sportfachstelle tätigen Personen, insbesondere im Bereich Jugend+Sport (J+S)",
@@ -2270,7 +2270,7 @@
   },
   {
    "slug": "126-515-123-53",
-   "path": "126-515-123-53",
+   "path": "1/126-515-123-53",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Entschädigung der Experten bei den Schüler-Radfahrerprüfungen",
@@ -2291,7 +2291,7 @@
   },
   {
    "slug": "126-515-856-1",
-   "path": "126-515-856-1",
+   "path": "1/126-515-856-1",
    "id": "GS GS 92, 127",
    "eli": null,
    "title": "Verordnung über die Entschädigung von Kursleitern und Referenten an Jungbürger- und Neubürgerkursen",
@@ -2312,7 +2312,7 @@
   },
   {
    "slug": "126-541",
-   "path": "126-541",
+   "path": "1/126-541",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Unfallfürsorge des Staatspersonals des Kantons Solothurn",
@@ -2333,7 +2333,7 @@
   },
   {
    "slug": "127-11",
-   "path": "127-11",
+   "path": "1/127-11",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Anwaltsregister",
@@ -2354,7 +2354,7 @@
   },
   {
    "slug": "128-111",
-   "path": "128-111",
+   "path": "1/128-111",
    "id": null,
    "eli": null,
    "title": "Verordnung über die juristische Grundausbildung",
@@ -2375,7 +2375,7 @@
   },
   {
    "slug": "128-121",
-   "path": "128-121",
+   "path": "1/128-121",
    "id": "GS GS 100, 159",
    "eli": null,
    "title": "Verordnung über Seminarkurse für Angestellte der Amtschreibereien zur Vorbereitung auf die solothurnische Notariatsprüfung",
@@ -2396,7 +2396,7 @@
   },
   {
    "slug": "128-213-jpv",
-   "path": "128-213-jpv",
+   "path": "1/128-213-jpv",
    "id": null,
    "eli": null,
    "title": "Juristische Prüfungsverordnung",
@@ -2417,7 +2417,7 @@
   },
   {
    "slug": "128-221",
-   "path": "128-221",
+   "path": "1/128-221",
    "id": "GS GS 100, 188",
    "eli": null,
    "title": "Verordnung über die Ausbildung von Fachpersonen der Amtschreiberei",
@@ -2438,7 +2438,7 @@
   },
   {
    "slug": "129-11",
-   "path": "129-11",
+   "path": "1/129-11",
    "id": null,
    "eli": null,
    "title": "Notariatsverordnung",
@@ -2459,7 +2459,7 @@
   },
   {
    "slug": "131-45",
-   "path": "131-45",
+   "path": "1/131-45",
    "id": "GS GS 90, 943",
    "eli": null,
    "title": "Verordnung über das Leumundszeugnis",
@@ -2480,7 +2480,7 @@
   },
   {
    "slug": "131-51-regv",
-   "path": "131-51-regv",
+   "path": "1/131-51-regv",
    "id": "GS GS 103, 23",
    "eli": null,
    "title": "Verordnung über die Harmonisierung amtlicher Register",
@@ -2501,7 +2501,7 @@
   },
   {
    "slug": "131-731-finanz-und-lastenausgleichsverordnung-filav-eg",
-   "path": "131-731-finanz-und-lastenausgleichsverordnung-filav-eg",
+   "path": "1/131-731-finanz-und-lastenausgleichsverordnung-filav-eg",
    "id": "GS GS 2014, 70",
    "eli": null,
    "title": "Verordnung über den Finanz- und Lastenausgleich der Einwohnergemeinden",
@@ -2522,7 +2522,7 @@
   },
   {
    "slug": "131-741-fiav-kg",
-   "path": "131-741-fiav-kg",
+   "path": "1/131-741-fiav-kg",
    "id": "GS GS 2019, 39",
    "eli": null,
    "title": "Verordnung über den Finanzausgleich der Kirchgemeinden",
@@ -2543,7 +2543,7 @@
   },
   {
    "slug": "212-11-vzd",
-   "path": "212-11-vzd",
+   "path": "2/212-11-vzd",
    "id": "GS GS 101, 244",
    "eli": null,
    "title": "Verordnung über den Zivilstandsdienst",
@@ -2564,7 +2564,7 @@
   },
   {
    "slug": "212-152-vas",
-   "path": "212-152-vas",
+   "path": "2/212-152-vas",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Aufsicht über Stiftungen",
@@ -2585,7 +2585,7 @@
   },
   {
    "slug": "212-331-inventarisations-verordnung",
-   "path": "212-331-inventarisations-verordnung",
+   "path": "2/212-331-inventarisations-verordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Inventaraufnahme und Schätzung im Erbgang",
@@ -2606,7 +2606,7 @@
   },
   {
    "slug": "212-331-2",
-   "path": "212-331-2",
+   "path": "2/212-331-2",
    "id": "GS GS 92, 318",
    "eli": null,
    "title": "Verordnung über die Entschädigung der Inventurbeamten",
@@ -2627,7 +2627,7 @@
   },
   {
    "slug": "212-432",
-   "path": "212-432",
+   "path": "2/212-432",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Veröffentlichung des Erwerbs von Grundeigentum",
@@ -2648,7 +2648,7 @@
   },
   {
    "slug": "212-435-3",
-   "path": "212-435-3",
+   "path": "2/212-435-3",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Enteignungsverfahren",
@@ -2669,7 +2669,7 @@
   },
   {
    "slug": "212-436",
-   "path": "212-436",
+   "path": "2/212-436",
    "id": "GS GS 2023, 42",
    "eli": null,
    "title": "Verordnung über die Enteignung von Kulturland",
@@ -2690,7 +2690,7 @@
   },
   {
    "slug": "212-451",
-   "path": "212-451",
+   "path": "2/212-451",
    "id": "GS GS 90, 586",
    "eli": null,
    "title": "Verordnung über das Register der vom Kanton ermächtigten Geldinstitute und Genossenschaften für die Viehverpfändungen",
@@ -2711,7 +2711,7 @@
   },
   {
    "slug": "212-471-1",
-   "path": "212-471-1",
+   "path": "2/212-471-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Anlage des eidgenössischen Grundbuches",
@@ -2732,7 +2732,7 @@
   },
   {
    "slug": "212-472",
-   "path": "212-472",
+   "path": "2/212-472",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Führung des Grundbuches",
@@ -2753,7 +2753,7 @@
   },
   {
    "slug": "212-473-82",
-   "path": "212-473-82",
+   "path": "2/212-473-82",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Schätzung des landwirtschaftlichen Ertragswertes",
@@ -2774,7 +2774,7 @@
   },
   {
    "slug": "212-477-1-vav-so",
-   "path": "212-477-1-vav-so",
+   "path": "2/212-477-1-vav-so",
    "id": null,
    "eli": null,
    "title": "Verordnung über die amtliche Vermessung",
@@ -2795,7 +2795,7 @@
   },
   {
    "slug": "212-478-41",
-   "path": "212-478-41",
+   "path": "2/212-478-41",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Überprüfung der allgemeinen Revision der Katasterschätzung",
@@ -2816,7 +2816,7 @@
   },
   {
    "slug": "212-478-42",
-   "path": "212-478-42",
+   "path": "2/212-478-42",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Katasterschätzung",
@@ -2837,7 +2837,7 @@
   },
   {
    "slug": "212-478-43",
-   "path": "212-478-43",
+   "path": "2/212-478-43",
    "id": "GS GS 91, 786",
    "eli": null,
    "title": "Verordnung über die allgemeine Revision der Katasterschätzung; Übergangsregelung",
@@ -2858,7 +2858,7 @@
   },
   {
    "slug": "212-555",
-   "path": "212-555",
+   "path": "2/212-555",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Verwertung von Fundgegenständen und die Verwendung des Erlöses",
@@ -2879,7 +2879,7 @@
   },
   {
    "slug": "311-3",
-   "path": "311-3",
+   "path": "3/311-3",
    "id": "GS GS 93, 164",
    "eli": null,
    "title": "Vollzugsverordnung zu Artikel 120 StGB über die straflose Unterbrechung der Schwangerschaft",
@@ -2900,7 +2900,7 @@
   },
   {
    "slug": "311-4-kov",
-   "path": "311-4-kov",
+   "path": "3/311-4-kov",
    "id": "GS GS 2016, 33",
    "eli": null,
    "title": "Verordnung über die kantonalen Ordnungsbussen und den Vollzug der Ordnungsbussengesetzgebung durch die Transportpolizei",
@@ -2921,7 +2921,7 @@
   },
   {
    "slug": "321-51-konfiskationsverordnung",
-   "path": "321-51-konfiskationsverordnung",
+   "path": "3/321-51-konfiskationsverordnung",
    "id": "GS GS 87, 604",
    "eli": null,
    "title": "Verordnung über die Aufbewahrung, Vernichtung und Verwertung eingezogener Gegenstände",
@@ -2942,7 +2942,7 @@
   },
   {
    "slug": "322-12",
-   "path": "322-12",
+   "path": "3/322-12",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Jugendstrafrechtspflege",
@@ -2963,7 +2963,7 @@
   },
   {
    "slug": "328-13",
-   "path": "328-13",
+   "path": "3/328-13",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Begnadigung",
@@ -2984,7 +2984,7 @@
   },
   {
    "slug": "331-12-juvv",
-   "path": "331-12-juvv",
+   "path": "3/331-12-juvv",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Justizvollzug",
@@ -3005,7 +3005,7 @@
   },
   {
    "slug": "411-254-nareg-vo",
-   "path": "411-254-nareg-vo",
+   "path": "4/411-254-nareg-vo",
    "id": "GS GS 2015, 65",
    "eli": null,
    "title": "Verordnung zum Register über die Gesundheitsfachpersonen NAREG",
@@ -3026,7 +3026,7 @@
   },
   {
    "slug": "413-121-1-vsv",
-   "path": "413-121-1-vsv",
+   "path": "4/413-121-1-vsv",
    "id": null,
    "eli": null,
    "title": "Volksschulverordnung",
@@ -3047,7 +3047,7 @@
   },
   {
    "slug": "413-412-laufbahnreglement",
-   "path": "413-412-laufbahnreglement",
+   "path": "4/413-412-laufbahnreglement",
    "id": "GS GS 105,132",
    "eli": null,
    "title": "Laufbahnreglement für die Volksschule",
@@ -3068,7 +3068,7 @@
   },
   {
    "slug": "413-614",
-   "path": "413-614",
+   "path": "4/413-614",
    "id": "GS GS 101, 84",
    "eli": null,
    "title": "Verordnung über die Gemeindebeiträge an die Kosten der gymnasialen Ausbildung während der obligatorischen Schulzeit",
@@ -3089,7 +3089,7 @@
   },
   {
    "slug": "414-71",
-   "path": "414-71",
+   "path": "4/414-71",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Benützung von Schulräumen und Schulanlagen der Kantons- und Berufsschulen",
@@ -3110,7 +3110,7 @@
   },
   {
    "slug": "414-113",
-   "path": "414-113",
+   "path": "4/414-113",
    "id": null,
    "eli": null,
    "title": "Mittelschulverordnung",
@@ -3131,7 +3131,7 @@
   },
   {
    "slug": "414-114-gymnasiumsverordnung-gymv",
-   "path": "414-114-gymnasiumsverordnung-gymv",
+   "path": "4/414-114-gymnasiumsverordnung-gymv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die gymnasialen Maturitätsschulen",
@@ -3152,7 +3152,7 @@
   },
   {
    "slug": "414-116-3",
-   "path": "414-116-3",
+   "path": "4/414-116-3",
    "id": "GS GS 2017, 32",
    "eli": null,
    "title": "Reglement über die Übertrittsbedingungen von Schülerinnen und Schülern der Sekundarstufe I aus den Bezirken Dorneck und Thierstein in die allgemeinbildenden Schulen der Sekundarstufe II des Kantons Basel-Landschaft",
@@ -3173,7 +3173,7 @@
   },
   {
    "slug": "414-116-4",
-   "path": "414-116-4",
+   "path": "4/414-116-4",
    "id": "GS GS 2016, 33",
    "eli": null,
    "title": "Reglement über die Übertrittsbedingungen von Schülerinnen und Schülern der Sekundarstufe I aus den Bezirken Dorneck und Thierstein in die allgemeinbildenden Schulen der Sekundarstufe II des Kantons Basel-Stadt",
@@ -3194,7 +3194,7 @@
   },
   {
    "slug": "414-116-22",
-   "path": "414-116-22",
+   "path": "4/414-116-22",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Aufnahme ins Regionale Gymnasium Laufental-Thierstein",
@@ -3215,7 +3215,7 @@
   },
   {
    "slug": "414-116-221",
-   "path": "414-116-221",
+   "path": "4/414-116-221",
    "id": "GS In der GS nicht publiziert.",
    "eli": null,
    "title": "Reglement zur Aufnahme ins Regionale Gymnasium Laufental-Thierstein",
@@ -3236,7 +3236,7 @@
   },
   {
    "slug": "414-118-passerelleverordnung",
-   "path": "414-118-passerelleverordnung",
+   "path": "4/414-118-passerelleverordnung",
    "id": "GS GS 2014, 46",
    "eli": null,
    "title": "Verordnung über die Passerelle Berufsmaturität oder Fachmaturität - universitäre Hochschulen",
@@ -3257,7 +3257,7 @@
   },
   {
    "slug": "414-132-fachmittelschulverordnung",
-   "path": "414-132-fachmittelschulverordnung",
+   "path": "4/414-132-fachmittelschulverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Fachmittelschule des Kantons Solothurn",
@@ -3278,7 +3278,7 @@
   },
   {
    "slug": "414-133",
-   "path": "414-133",
+   "path": "4/414-133",
    "id": null,
    "eli": null,
    "title": "Promotionsreglement für die Fachmittelschule",
@@ -3299,7 +3299,7 @@
   },
   {
    "slug": "414-134-prufungsverordnung-fur-die-abschlussprufungen-der-fachmittelschule-fms",
-   "path": "414-134-prufungsverordnung-fur-die-abschlussprufungen-der-fachmittelschule-fms",
+   "path": "4/414-134-prufungsverordnung-fur-die-abschlussprufungen-der-fachmittelschule-fms",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Erteilung des Fachmittelschulausweises an kantonalen Fachmittelschulen",
@@ -3320,7 +3320,7 @@
   },
   {
    "slug": "414-135",
-   "path": "414-135",
+   "path": "4/414-135",
    "id": null,
    "eli": null,
    "title": "Aufnahmereglement für die Fachmittelschule",
@@ -3341,7 +3341,7 @@
   },
   {
    "slug": "414-151-2",
-   "path": "414-151-2",
+   "path": "4/414-151-2",
    "id": null,
    "eli": null,
    "title": "Verordnung über Schulgelder, Gebühren und Kostenbeiträge an den Mittelschulen",
@@ -3362,7 +3362,7 @@
   },
   {
    "slug": "414-441-5-promotionsreglement-maturitatsschulen",
-   "path": "414-441-5-promotionsreglement-maturitatsschulen",
+   "path": "4/414-441-5-promotionsreglement-maturitatsschulen",
    "id": null,
    "eli": null,
    "title": "Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons Solothurn",
@@ -3383,7 +3383,7 @@
   },
   {
    "slug": "414-471-12",
-   "path": "414-471-12",
+   "path": "4/414-471-12",
    "id": null,
    "eli": null,
    "title": "Reglement über die Fachmaturitäten",
@@ -3404,7 +3404,7 @@
   },
   {
    "slug": "414-472",
-   "path": "414-472",
+   "path": "4/414-472",
    "id": "GS GS 2013, 24",
    "eli": null,
    "title": "Reglement über die gymnasialen Maturitätsprüfungen",
@@ -3425,7 +3425,7 @@
   },
   {
    "slug": "415-215-1",
-   "path": "415-215-1",
+   "path": "4/415-215-1",
    "id": "GS, Beschluss vom 2010-09-28",
    "eli": null,
    "title": "Verordnung über Schulgelder und Schulgebühren an den Höheren Fachschulen",
@@ -3446,7 +3446,7 @@
   },
   {
    "slug": "416-112-vbb",
-   "path": "416-112-vbb",
+   "path": "4/416-112-vbb",
    "id": "GS GS 103, 136",
    "eli": null,
    "title": "Verordnung über die Berufsbildung",
@@ -3467,7 +3467,7 @@
   },
   {
    "slug": "416-112-1",
-   "path": "416-112-1",
+   "path": "4/416-112-1",
    "id": "GS GS 104, 174",
    "eli": null,
    "title": "Geschäftsreglement der Beschwerdekommission der Berufsbildung",
@@ -3488,7 +3488,7 @@
   },
   {
    "slug": "416-113-1",
-   "path": "416-113-1",
+   "path": "4/416-113-1",
    "id": "GS GS 2013, 21",
    "eli": null,
    "title": "Reglement über die Berufsmaturität",
@@ -3509,7 +3509,7 @@
   },
   {
    "slug": "416-114-1-bvj-reglement",
-   "path": "416-114-1-bvj-reglement",
+   "path": "4/416-114-1-bvj-reglement",
    "id": "GS GS 2014, 3",
    "eli": null,
    "title": "Reglement für das Berufsvorbereitungsjahr",
@@ -3530,7 +3530,7 @@
   },
   {
    "slug": "416-114-2-invol-reglement",
-   "path": "416-114-2-invol-reglement",
+   "path": "4/416-114-2-invol-reglement",
    "id": "GS GS 2017, 54",
    "eli": null,
    "title": "Reglement für die Integrationsvorlehre",
@@ -3551,7 +3551,7 @@
   },
   {
    "slug": "416-142",
-   "path": "416-142",
+   "path": "4/416-142",
    "id": null,
    "eli": null,
    "title": "Reglement über die Notengebung an den Berufsfachschulen",
@@ -3572,7 +3572,7 @@
   },
   {
    "slug": "416-144-abu-prufungsreglement",
-   "path": "416-144-abu-prufungsreglement",
+   "path": "4/416-144-abu-prufungsreglement",
    "id": "GS GS 2013, 17",
    "eli": null,
    "title": "Reglement über das Qualifikationsverfahren im Fach Allgemeinbildung in der beruflichen Grundbildung",
@@ -3593,7 +3593,7 @@
   },
   {
    "slug": "416-145-hf-pflege",
-   "path": "416-145-hf-pflege",
+   "path": "4/416-145-hf-pflege",
    "id": "GS GS 2015, 1",
    "eli": null,
    "title": "Studienreglement der Höheren Fachschule Pflege",
@@ -3614,7 +3614,7 @@
   },
   {
    "slug": "416-353-652",
-   "path": "416-353-652",
+   "path": "4/416-353-652",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Einsatz und die Entschädigung von Expertinnen und Experten an den Berufsmaturitätsprüfungen",
@@ -3635,7 +3635,7 @@
   },
   {
    "slug": "419-12-stipendienverordnung",
-   "path": "419-12-stipendienverordnung",
+   "path": "4/419-12-stipendienverordnung",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über Ausbildungsbeiträge",
@@ -3656,7 +3656,7 @@
   },
   {
    "slug": "431-115",
-   "path": "431-115",
+   "path": "4/431-115",
    "id": "GS GS 99, 50",
    "eli": null,
    "title": "Verordnung über das Kuratorium für Kulturförderung",
@@ -3677,7 +3677,7 @@
   },
   {
    "slug": "431-117",
-   "path": "431-117",
+   "path": "4/431-117",
    "id": null,
    "eli": null,
    "title": "Verordnung über die künstlerische Ausschmückung staatlicher Bauten",
@@ -3698,7 +3698,7 @@
   },
   {
    "slug": "435-141",
-   "path": "435-141",
+   "path": "4/435-141",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Natur- und Heimatschutz",
@@ -3719,7 +3719,7 @@
   },
   {
    "slug": "435-146",
-   "path": "435-146",
+   "path": "4/435-146",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Pflanzenschutz",
@@ -3740,7 +3740,7 @@
   },
   {
    "slug": "435-148-5",
-   "path": "435-148-5",
+   "path": "4/435-148-5",
    "id": "GS GS 84, 177",
    "eli": null,
    "title": "Verordnung über den Schutz der Weinbergschnecke",
@@ -3761,7 +3761,7 @@
   },
   {
    "slug": "436-11-kulturdenkmaler-verordnung",
-   "path": "436-11-kulturdenkmaler-verordnung",
+   "path": "4/436-11-kulturdenkmaler-verordnung",
    "id": "GS GS 93, 776",
    "eli": null,
    "title": "Verordnung über den Schutz der historischen Kulturdenkmäler",
@@ -3782,7 +3782,7 @@
   },
   {
    "slug": "511-12",
-   "path": "511-12",
+   "path": "5/511-12",
    "id": null,
    "eli": null,
    "title": "Dienstreglement für die Kantonspolizei",
@@ -3803,7 +3803,7 @@
   },
   {
    "slug": "511-13-poldavo",
-   "path": "511-13-poldavo",
+   "path": "5/511-13-poldavo",
    "id": "GS GS 98, 82",
    "eli": null,
    "title": "Verordnung über die polizeiliche Datenerhebung, -bearbeitung und –speicherung",
@@ -3824,7 +3824,7 @@
   },
   {
    "slug": "511-121-dienstaufsichtsverordnung",
-   "path": "511-121-dienstaufsichtsverordnung",
+   "path": "5/511-121-dienstaufsichtsverordnung",
    "id": "GS GS 2012, 31",
    "eli": null,
    "title": "Verordnung über die Dienstaufsicht und Kontrolle der Tätigkeiten der Polizei Kanton Solothurn zur Wahrung der inneren Sicherheit",
@@ -3845,7 +3845,7 @@
   },
   {
    "slug": "511-131",
-   "path": "511-131",
+   "path": "5/511-131",
    "id": "GS GS 92, 125",
    "eli": null,
    "title": "Verordnung über Privatdetektive und Sicherheitsunternehmen",
@@ -3866,7 +3866,7 @@
   },
   {
    "slug": "512-11-ausweisverordnung",
-   "path": "512-11-ausweisverordnung",
+   "path": "5/512-11-ausweisverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Einführung des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige",
@@ -3887,7 +3887,7 @@
   },
   {
    "slug": "512-42-ruhetagsverordnung-rtv",
-   "path": "512-42-ruhetagsverordnung-rtv",
+   "path": "5/512-42-ruhetagsverordnung-rtv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die öffentlichen Ruhetage",
@@ -3908,7 +3908,7 @@
   },
   {
    "slug": "512-153-ev-aig-und-asylg",
-   "path": "512-153-ev-aig-und-asylg",
+   "path": "5/512-153-ev-aig-und-asylg",
    "id": "GS GS 2011, 34",
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration und zum Asylgesetz",
@@ -3929,7 +3929,7 @@
   },
   {
    "slug": "512-211",
-   "path": "512-211",
+   "path": "5/512-211",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug des eidgenössischen Waffenrechts",
@@ -3950,7 +3950,7 @@
   },
   {
    "slug": "512-251-kantonale-sprengstoffverordnung",
-   "path": "512-251-kantonale-sprengstoffverordnung",
+   "path": "5/512-251-kantonale-sprengstoffverordnung",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zur Bundesgesetzgebung über explosionsgefährliche Stoffe",
@@ -3971,7 +3971,7 @@
   },
   {
    "slug": "521-11-vbsa",
-   "path": "521-11-vbsa",
+   "path": "5/521-11-vbsa",
    "id": "GS GS 2020, 32",
    "eli": null,
    "title": "Verordnung über die Bewilligung von Sportschiessanlagen",
@@ -3992,7 +3992,7 @@
   },
   {
    "slug": "521-931",
-   "path": "521-931",
+   "path": "5/521-931",
    "id": "GS GS 95, 120",
    "eli": null,
    "title": "Verwaltungsreglement \"Winkelried-Fonds\"",
@@ -4013,7 +4013,7 @@
   },
   {
    "slug": "523-11-sportverordnung",
-   "path": "523-11-sportverordnung",
+   "path": "5/523-11-sportverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Kantonale Sportfachstelle und die Kantonale Sportkommission",
@@ -4034,7 +4034,7 @@
   },
   {
    "slug": "531-2-bzvso",
-   "path": "531-2-bzvso",
+   "path": "5/531-2-bzvso",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Bevölkerungsschutz und den Zivilschutz",
@@ -4055,7 +4055,7 @@
   },
   {
    "slug": "613-31",
-   "path": "613-31",
+   "path": "6/613-31",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer",
@@ -4076,7 +4076,7 @@
   },
   {
    "slug": "613-41",
-   "path": "613-41",
+   "path": "6/613-41",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer",
@@ -4097,7 +4097,7 @@
   },
   {
    "slug": "614-12",
-   "path": "614-12",
+   "path": "6/614-12",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern",
@@ -4118,7 +4118,7 @@
   },
   {
    "slug": "614-14",
-   "path": "614-14",
+   "path": "6/614-14",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Abrechnungsverfahren beim Einheitsbezug von Staats- und Gemeindesteuern",
@@ -4139,7 +4139,7 @@
   },
   {
    "slug": "614-72-hundeverordnung",
-   "path": "614-72-hundeverordnung",
+   "path": "6/614-72-hundeverordnung",
    "id": "GS GS 102, 72",
    "eli": null,
    "title": "Verordnung zum Gesetz über das Halten von Hunden",
@@ -4160,7 +4160,7 @@
   },
   {
    "slug": "614-136",
-   "path": "614-136",
+   "path": "6/614-136",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Entschädigung der Staatssteuerregisterführer und Staatssteuerregisterführerinnen",
@@ -4181,7 +4181,7 @@
   },
   {
    "slug": "614-159-01",
-   "path": "614-159-01",
+   "path": "6/614-159-01",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 1: Organisation des kantonalen Steuerwesens für die Veranlagung der Haupt- und Nebensteuern des Staates und der direkten Bundessteuer",
@@ -4202,7 +4202,7 @@
   },
   {
    "slug": "614-159-02",
-   "path": "614-159-02",
+   "path": "6/614-159-02",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 2: Organisation des kantonalen Steuerwesens für die Veranlagung der Grundstückgewinnsteuer",
@@ -4223,7 +4223,7 @@
   },
   {
    "slug": "614-159-03",
-   "path": "614-159-03",
+   "path": "6/614-159-03",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 3: Erhebung der Quellensteuer",
@@ -4244,7 +4244,7 @@
   },
   {
    "slug": "614-159-04",
-   "path": "614-159-04",
+   "path": "6/614-159-04",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 4: Organisation des kantonalen Steuerwesens für die Veranlagung der Nebensteuern (Handänderungssteuer, Nachlasstaxe, Erbschafts- und Schenkungssteuer)",
@@ -4265,7 +4265,7 @@
   },
   {
    "slug": "614-159-05",
-   "path": "614-159-05",
+   "path": "6/614-159-05",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 5: Organisation des Steuerbezuges für die Haupt- und Nebensteuern des Staates",
@@ -4286,7 +4286,7 @@
   },
   {
    "slug": "614-159-06",
-   "path": "614-159-06",
+   "path": "6/614-159-06",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 6: Meldewesen und Amtshilfe im Steuerverfahren",
@@ -4307,7 +4307,7 @@
   },
   {
    "slug": "614-159-07",
-   "path": "614-159-07",
+   "path": "6/614-159-07",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 7: Auskünfte aus Steuerakten und Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte",
@@ -4328,7 +4328,7 @@
   },
   {
    "slug": "614-159-08",
-   "path": "614-159-08",
+   "path": "6/614-159-08",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 8: Auskünfte aus dem Steuerregister",
@@ -4349,7 +4349,7 @@
   },
   {
    "slug": "614-159-10",
-   "path": "614-159-10",
+   "path": "6/614-159-10",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 10 über Bezug, Fälligkeit und Verzinsung der Haupt- und Nebensteuern",
@@ -4370,7 +4370,7 @@
   },
   {
    "slug": "614-159-11",
-   "path": "614-159-11",
+   "path": "6/614-159-11",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 11: Zahlungserleichterungen, Erlass und Abschreibungen",
@@ -4391,7 +4391,7 @@
   },
   {
    "slug": "614-159-12",
-   "path": "614-159-12",
+   "path": "6/614-159-12",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 12: Berufliche Vorsorge",
@@ -4412,7 +4412,7 @@
   },
   {
    "slug": "614-159-13",
-   "path": "614-159-13",
+   "path": "6/614-159-13",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 13: Abzüge für Berufskosten",
@@ -4433,7 +4433,7 @@
   },
   {
    "slug": "614-159-15",
-   "path": "614-159-15",
+   "path": "6/614-159-15",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 15: Bemessung des Mietwertes der eigenen Wohnung",
@@ -4454,7 +4454,7 @@
   },
   {
    "slug": "614-159-16",
-   "path": "614-159-16",
+   "path": "6/614-159-16",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 16: Unterhalts-, Betriebs- und Verwaltungskosten von Liegenschaften im Privatvermögen",
@@ -4475,7 +4475,7 @@
   },
   {
    "slug": "614-159-18",
-   "path": "614-159-18",
+   "path": "6/614-159-18",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 18: Besteuerung nach dem Aufwand",
@@ -4496,7 +4496,7 @@
   },
   {
    "slug": "614-159-20",
-   "path": "614-159-20",
+   "path": "6/614-159-20",
    "id": null,
    "eli": null,
    "title": "Steuerverordnung Nr. 20: Anpassung von Tarifstufen, allgemeinen Abzügen und Sozialabzügen an die Teuerung",
@@ -4517,7 +4517,7 @@
   },
   {
    "slug": "614-159-21",
-   "path": "614-159-21",
+   "path": "6/614-159-21",
    "id": "GS GS 2019, 42",
    "eli": null,
    "title": "Steuerverordnung Nr. 21: Elektronisches Einreichen der Steuererklärung",
@@ -4538,7 +4538,7 @@
   },
   {
    "slug": "614-159-22",
-   "path": "614-159-22",
+   "path": "6/614-159-22",
    "id": "GS GS 2021, 20",
    "eli": null,
    "title": "Steuerverordnung Nr. 22: Elektronische Zustellung von Verfügungen und Rechnungen",
@@ -4559,7 +4559,7 @@
   },
   {
    "slug": "614-159-23",
-   "path": "614-159-23",
+   "path": "6/614-159-23",
    "id": "GS GS 2022, 26",
    "eli": null,
    "title": "Steuerverordnung Nr. 23: Einheitsbezug",
@@ -4580,7 +4580,7 @@
   },
   {
    "slug": "614-159-24",
-   "path": "614-159-24",
+   "path": "6/614-159-24",
    "id": "GS GS 2024, 39",
    "eli": null,
    "title": "Steuerverordnung Nr. 24: Algorithmische Systeme",
@@ -4601,7 +4601,7 @@
   },
   {
    "slug": "614-175-1",
-   "path": "614-175-1",
+   "path": "6/614-175-1",
    "id": "GS GS 84, 89",
    "eli": null,
    "title": "Verordnung über die pauschale Steueranrechnung für den Kanton Solothurn",
@@ -4622,7 +4622,7 @@
   },
   {
    "slug": "614-175-51",
-   "path": "614-175-51",
+   "path": "6/614-175-51",
    "id": "GS GS 79, 40",
    "eli": null,
    "title": "Vollzugsverordnung zum Bundesratsbeschluss über den zusätzlichen Steuerrückbehalt USA",
@@ -4643,7 +4643,7 @@
   },
   {
    "slug": "614-175-611",
-   "path": "614-175-611",
+   "path": "6/614-175-611",
    "id": "GS GS 2011, 37",
    "eli": null,
    "title": "Verordnung zur Vereinbarung zwischen der Schweiz und Frankreich über die Besteuerung der Erwerbseinkünfte von Grenzgängern",
@@ -4664,7 +4664,7 @@
   },
   {
    "slug": "618-56-beitragsreglement-pravention",
-   "path": "618-56-beitragsreglement-pravention",
+   "path": "6/618-56-beitragsreglement-pravention",
    "id": "GS GS 2025, 23",
    "eli": null,
    "title": "Reglement über die Beiträge an den Brandschutz und die Elementarschadenprävention",
@@ -4685,7 +4685,7 @@
   },
   {
    "slug": "618-112-gebaudeversicherungsverordnung-gvv",
-   "path": "618-112-gebaudeversicherungsverordnung-gvv",
+   "path": "6/618-112-gebaudeversicherungsverordnung-gvv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesetz über die Gebäudeversicherung, den Brandschutz und die Elementarschadenprävention, die Feuerwehr und den Elementarschadenfonds",
@@ -4706,7 +4706,7 @@
   },
   {
    "slug": "618-112-24-schatzungsreglement",
-   "path": "618-112-24-schatzungsreglement",
+   "path": "6/618-112-24-schatzungsreglement",
    "id": "GS GS 2025, 22",
    "eli": null,
    "title": "Reglement über die Schätzung von Versicherungswert und Schäden",
@@ -4727,7 +4727,7 @@
   },
   {
    "slug": "618-114",
-   "path": "618-114",
+   "path": "6/618-114",
    "id": "GS GS 2025, 16",
    "eli": null,
    "title": "Verordnung über die Entschädigung des Verwaltungsrates der Solothurnischen Gebäudeversicherung",
@@ -4748,7 +4748,7 @@
   },
   {
    "slug": "618-517-feuerwehrwesen-reglement",
-   "path": "618-517-feuerwehrwesen-reglement",
+   "path": "6/618-517-feuerwehrwesen-reglement",
    "id": "GS GS 2025, 27",
    "eli": null,
    "title": "Reglement betreffend Feuerwehren und Löschwasserversorgung",
@@ -4769,7 +4769,7 @@
   },
   {
    "slug": "625-12-fivo",
-   "path": "625-12-fivo",
+   "path": "6/625-12-fivo",
    "id": null,
    "eli": null,
    "title": "Fischereiverordnung",
@@ -4790,7 +4790,7 @@
   },
   {
    "slug": "626-12-jav",
-   "path": "626-12-jav",
+   "path": "6/626-12-jav",
    "id": null,
    "eli": null,
    "title": "Jagdverordnung",
@@ -4811,7 +4811,7 @@
   },
   {
    "slug": "626-15-japv",
-   "path": "626-15-japv",
+   "path": "6/626-15-japv",
    "id": null,
    "eli": null,
    "title": "Jagdprüfungsverordnung",
@@ -4832,7 +4832,7 @@
   },
   {
    "slug": "711-15-vvk",
-   "path": "711-15-vvk",
+   "path": "7/711-15-vvk",
    "id": null,
    "eli": null,
    "title": "Verordnung über Verfahrenskoordination und Umweltverträglichkeitsprüfung",
@@ -4853,7 +4853,7 @@
   },
   {
    "slug": "711-25",
-   "path": "711-25",
+   "path": "7/711-25",
    "id": null,
    "eli": null,
    "title": "Verordnung über Staatsbeiträge an die Kosten der Orts- und Regionalplanung",
@@ -4874,7 +4874,7 @@
   },
   {
    "slug": "711-31",
-   "path": "711-31",
+   "path": "7/711-31",
    "id": "GS GS 88, 43",
    "eli": null,
    "title": "Verordnung über Baulandumlegung und Grenzbereinigung",
@@ -4895,7 +4895,7 @@
   },
   {
    "slug": "711-41-gbv",
-   "path": "711-41-gbv",
+   "path": "7/711-41-gbv",
    "id": null,
    "eli": null,
    "title": "Kantonale Verordnung über Grundeigentümerbeiträge und -gebühren",
@@ -4916,7 +4916,7 @@
   },
   {
    "slug": "711-61-kbv",
-   "path": "711-61-kbv",
+   "path": "7/711-61-kbv",
    "id": null,
    "eli": null,
    "title": "Kantonale Bauverordnung",
@@ -4937,7 +4937,7 @@
   },
   {
    "slug": "711-65-v-elbau",
-   "path": "711-65-v-elbau",
+   "path": "7/711-65-v-elbau",
    "id": "GS GS 2024, 16",
    "eli": null,
    "title": "Verordnung über das elektronische Baugesuchsverfahren",
@@ -4958,7 +4958,7 @@
   },
   {
    "slug": "711-271-geoiv",
-   "path": "711-271-geoiv",
+   "path": "7/711-271-geoiv",
    "id": "GS GS 2015, 54",
    "eli": null,
    "title": "Geoinformationsverordnung",
@@ -4979,7 +4979,7 @@
   },
   {
    "slug": "711-515",
-   "path": "711-515",
+   "path": "7/711-515",
    "id": "GS GS 91, 428",
    "eli": null,
    "title": "Verordnung über den Schutz von Fossilien und Mineralien",
@@ -5000,7 +5000,7 @@
   },
   {
    "slug": "712-16-vwba",
-   "path": "712-16-vwba",
+   "path": "7/712-16-vwba",
    "id": "GS GS 104, 183",
    "eli": null,
    "title": "Verordnung über Wasser, Boden und Abfall",
@@ -5021,7 +5021,7 @@
   },
   {
    "slug": "712-922",
-   "path": "712-922",
+   "path": "7/712-922",
    "id": "GS GS 95, 271",
    "eli": null,
    "title": "Verordnung über den kantonalen Schadendienst",
@@ -5042,7 +5042,7 @@
   },
   {
    "slug": "721-55-subv",
-   "path": "721-55-subv",
+   "path": "7/721-55-subv",
    "id": null,
    "eli": null,
    "title": "Submissionsverordnung",
@@ -5063,7 +5063,7 @@
   },
   {
    "slug": "725-112-kantonsstrassen-beitragsverordnung",
-   "path": "725-112-kantonsstrassen-beitragsverordnung",
+   "path": "7/725-112-kantonsstrassen-beitragsverordnung",
    "id": "GS GS 97, 197",
    "eli": null,
    "title": "Verordnung über die Festsetzung der Beiträge der Einwohnergemeinden an den Bau von Kantonsstrassen",
@@ -5084,7 +5084,7 @@
   },
   {
    "slug": "725-126",
-   "path": "725-126",
+   "path": "7/725-126",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Unterhalt und den Ausbau von Strassen im Berggebiet sowie von einfachen Parkplätzen im Erholungsgebiet aus den zweckgebundenen Mitteln der Motorfahrzeugsteuer",
@@ -5105,7 +5105,7 @@
   },
   {
    "slug": "732-11-ovv",
-   "path": "732-11-ovv",
+   "path": "7/732-11-ovv",
    "id": "GS GS 2023, 2",
    "eli": null,
    "title": "Verordnung über den öffentlichen Verkehr",
@@ -5126,7 +5126,7 @@
   },
   {
    "slug": "733-11",
-   "path": "733-11",
+   "path": "7/733-11",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Strassenverkehr",
@@ -5147,7 +5147,7 @@
   },
   {
    "slug": "736-12",
-   "path": "736-12",
+   "path": "7/736-12",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Schifffahrt",
@@ -5168,7 +5168,7 @@
   },
   {
    "slug": "737-1",
-   "path": "737-1",
+   "path": "7/737-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Einführung des Bundesgesetzes über die Luftfahrt (Luftfahrtsgesetz)",
@@ -5189,7 +5189,7 @@
   },
   {
    "slug": "739-1",
-   "path": "739-1",
+   "path": "7/739-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über Rohrleitungsanlagen",
@@ -5210,7 +5210,7 @@
   },
   {
    "slug": "811-12-gesv",
-   "path": "811-12-gesv",
+   "path": "8/811-12-gesv",
    "id": null,
    "eli": null,
    "title": "Vollzugsverordnung zum Gesundheitsgesetz",
@@ -5231,7 +5231,7 @@
   },
   {
    "slug": "811-13",
-   "path": "811-13",
+   "path": "8/811-13",
    "id": "GS GS 099, 169",
    "eli": null,
    "title": "Verordnung über die Amteiärzte und Amteiärztinnen sowie die Infektionsärzte und Infektionsärztinnen",
@@ -5252,7 +5252,7 @@
   },
   {
    "slug": "811-14",
-   "path": "811-14",
+   "path": "8/811-14",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schutz vor Passivrauchen",
@@ -5273,7 +5273,7 @@
   },
   {
    "slug": "811-16-kantonale-epidemienverordnung-v-epg",
-   "path": "811-16-kantonale-epidemienverordnung-v-epg",
+   "path": "8/811-16-kantonale-epidemienverordnung-v-epg",
    "id": "GS GS 2019, 12",
    "eli": null,
    "title": "Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung",
@@ -5294,7 +5294,7 @@
   },
   {
    "slug": "811-18-v-eg-ausbildungsfordergesetz-pflege",
-   "path": "811-18-v-eg-ausbildungsfordergesetz-pflege",
+   "path": "8/811-18-v-eg-ausbildungsfordergesetz-pflege",
    "id": "GS GS 2024, 15",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege",
@@ -5315,7 +5315,7 @@
   },
   {
    "slug": "811-19-aus-und-weiterbildungsverpflichtungsverordnung-gesundheitsberufe",
-   "path": "811-19-aus-und-weiterbildungsverpflichtungsverordnung-gesundheitsberufe",
+   "path": "8/811-19-aus-und-weiterbildungsverpflichtungsverordnung-gesundheitsberufe",
    "id": "GS GS 2026, 1",
    "eli": null,
    "title": "Verordnung über die Aus- und Weiterbildung in nicht-universitären Gesundheitsberufen",
@@ -5336,7 +5336,7 @@
   },
   {
    "slug": "811-121-zulassungsverordnung-zulav",
-   "path": "811-121-zulassungsverordnung-zulav",
+   "path": "8/811-121-zulassungsverordnung-zulav",
    "id": "GS GS 2024, 24",
    "eli": null,
    "title": "Verordnung über die Zulassung von Leistungserbringern im ambulanten Bereich zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung",
@@ -5357,7 +5357,7 @@
   },
   {
    "slug": "811-422-4",
-   "path": "811-422-4",
+   "path": "8/811-422-4",
    "id": "GS GS 2011, 27",
    "eli": null,
    "title": "Verordnung über den Lohn und die Entschädigung der Studierenden der höheren Berufsbildung (Diplompflege HF) bei der Solothurner Spitäler AG",
@@ -5378,7 +5378,7 @@
   },
   {
    "slug": "812-2-biosv",
-   "path": "812-2-biosv",
+   "path": "8/812-2-biosv",
    "id": "GS GS 2019, 47",
    "eli": null,
    "title": "Biosicherheitsverordnung",
@@ -5399,7 +5399,7 @@
   },
   {
    "slug": "812-41-lrv-so",
-   "path": "812-41-lrv-so",
+   "path": "8/812-41-lrv-so",
    "id": null,
    "eli": null,
    "title": "Luftreinhalte-Verordnung",
@@ -5420,7 +5420,7 @@
   },
   {
    "slug": "812-53",
-   "path": "812-53",
+   "path": "8/812-53",
    "id": "GS GS 92, 994",
    "eli": null,
    "title": "Verordnung über die Lagerung und Beseitigung von ausgedienten Fahrzeugen",
@@ -5441,7 +5441,7 @@
   },
   {
    "slug": "812-55",
-   "path": "812-55",
+   "path": "8/812-55",
    "id": "GS GS 94, 868",
    "eli": null,
    "title": "Verordnung über den Vollzug der eidgenössischen Störfallverordnung",
@@ -5462,7 +5462,7 @@
   },
   {
    "slug": "812-56-chemikalienverordnung-chemv-so",
-   "path": "812-56-chemikalienverordnung-chemv-so",
+   "path": "8/812-56-chemikalienverordnung-chemv-so",
    "id": "GS GS 104, 177",
    "eli": null,
    "title": "Verordnung über den Vollzug der Eidgenössischen Chemikaliengesetzgebung, der Dünger-Verordnung und der Pflanzenschutzmittelverordnung",
@@ -5483,7 +5483,7 @@
   },
   {
    "slug": "812-61-lsv-so",
-   "path": "812-61-lsv-so",
+   "path": "8/812-61-lsv-so",
    "id": "GS GS 97, 185",
    "eli": null,
    "title": "Lärmschutz-Verordnung des Kantons Solothurn",
@@ -5504,7 +5504,7 @@
   },
   {
    "slug": "812-72",
-   "path": "812-72",
+   "path": "8/812-72",
    "id": "GS GS 87, 603",
    "eli": null,
    "title": "Vollzugsverordnung zur Verordnung des Schweizerischen Bundesrates über den Strahlenschutz",
@@ -5525,7 +5525,7 @@
   },
   {
    "slug": "813-14-heilmittel-und-betaubungsmittelverordnung-hbv",
-   "path": "813-14-heilmittel-und-betaubungsmittelverordnung-hbv",
+   "path": "8/813-14-heilmittel-und-betaubungsmittelverordnung-hbv",
    "id": "GS GS 2019, 11",
    "eli": null,
    "title": "Verordnung über die Heilmittel und die Betäubungsmittel",
@@ -5546,7 +5546,7 @@
   },
   {
    "slug": "817-116-spivo",
-   "path": "817-116-spivo",
+   "path": "8/817-116-spivo",
    "id": "GS GS 2011, 47",
    "eli": null,
    "title": "Verordnung über die Spitalliste",
@@ -5567,7 +5567,7 @@
   },
   {
    "slug": "821-51",
-   "path": "821-51",
+   "path": "8/821-51",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Einführung des Gleichstellungsgesetzes",
@@ -5588,7 +5588,7 @@
   },
   {
    "slug": "831-2-sv",
-   "path": "831-2-sv",
+   "path": "8/831-2-sv",
    "id": null,
    "eli": null,
    "title": "Sozialverordnung",
@@ -5609,7 +5609,7 @@
   },
   {
    "slug": "831-3-rkel",
-   "path": "831-3-rkel",
+   "path": "8/831-3-rkel",
    "id": null,
    "eli": null,
    "title": "Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen",
@@ -5630,7 +5630,7 @@
   },
   {
    "slug": "832-15-aup",
-   "path": "832-15-aup",
+   "path": "8/832-15-aup",
    "id": "GS GS 105, 120",
    "eli": null,
    "title": "Verordnung über die Akut- und Übergangspflege",
@@ -5651,7 +5651,7 @@
   },
   {
    "slug": "832-214",
-   "path": "832-214",
+   "path": "8/832-214",
    "id": "GS GS 95, 311",
    "eli": null,
    "title": "Reglement über die Prämienverbilligung in Härtefällen",
@@ -5672,7 +5672,7 @@
   },
   {
    "slug": "832-215",
-   "path": "832-215",
+   "path": "8/832-215",
    "id": "GS GS 97, 96",
    "eli": null,
    "title": "Reglement über die Prämienverbilligung für Personen, die an der Quelle besteuert werden",
@@ -5693,7 +5693,7 @@
   },
   {
    "slug": "837-531",
-   "path": "837-531",
+   "path": "8/837-531",
    "id": null,
    "eli": null,
    "title": "Verwaltungsreglement Adolf-Schläfli-Fonds",
@@ -5714,7 +5714,7 @@
   },
   {
    "slug": "837-532",
-   "path": "837-532",
+   "path": "8/837-532",
    "id": "GS GS 98, 323",
    "eli": null,
    "title": "Verwaltungsreglement Olga Ziegler-Fonds",
@@ -5735,7 +5735,7 @@
   },
   {
    "slug": "837-533",
-   "path": "837-533",
+   "path": "8/837-533",
    "id": "GS GS 104, 139",
    "eli": null,
    "title": "Verwaltungsreglement Verwendung Alkoholzehntel",
@@ -5756,7 +5756,7 @@
   },
   {
    "slug": "837-534",
-   "path": "837-534",
+   "path": "8/837-534",
    "id": "GS GS 104, 127",
    "eli": null,
    "title": "Verwaltungsreglement über den kantonalen Fonds für die Prävention und Bekämpfung der Spielsucht",
@@ -5777,7 +5777,7 @@
   },
   {
    "slug": "837-535",
-   "path": "837-535",
+   "path": "8/837-535",
    "id": "GS GS 2011, 67",
    "eli": null,
    "title": "Verwaltungsreglement Max-Müller-Fonds",
@@ -5798,7 +5798,7 @@
   },
   {
    "slug": "837-536-2-slfv",
-   "path": "837-536-2-slfv",
+   "path": "8/837-536-2-slfv",
    "id": "GS GS 2020, 82",
    "eli": null,
    "title": "Verordnung über die Swisslos-Fonds",
@@ -5819,7 +5819,7 @@
   },
   {
    "slug": "921-12-alv",
-   "path": "921-12-alv",
+   "path": "9/921-12-alv",
    "id": null,
    "eli": null,
    "title": "Allgemeine Landwirtschaftsverordnung",
@@ -5840,7 +5840,7 @@
   },
   {
    "slug": "922-15",
-   "path": "922-15",
+   "path": "9/922-15",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Entschädigung der Kantonalen Schätzungsstelle für die Schätzung des landwirtschaftlichen Ertragswertes",
@@ -5861,7 +5861,7 @@
   },
   {
    "slug": "923-12-bodenverbesserungsverordnung-bovo",
-   "path": "923-12-bodenverbesserungsverordnung-bovo",
+   "path": "9/923-12-bodenverbesserungsverordnung-bovo",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Bodenverbesserungen in der Landwirtschaft",
@@ -5882,7 +5882,7 @@
   },
   {
    "slug": "924-12",
-   "path": "924-12",
+   "path": "9/924-12",
    "id": null,
    "eli": null,
    "title": "Verordnung über Investitionshilfen in der Landwirtschaft (IHV)",
@@ -5903,7 +5903,7 @@
   },
   {
    "slug": "925-12-vlb",
-   "path": "925-12-vlb",
+   "path": "9/925-12-vlb",
    "id": null,
    "eli": null,
    "title": "Verordnung über die land- und hauswirtschaftliche Aus- und Weiterbildung",
@@ -5924,7 +5924,7 @@
   },
   {
    "slug": "926-712-vhtss",
-   "path": "926-712-vhtss",
+   "path": "9/926-712-vhtss",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Honorare und Entschädigungen im Bereich Tierseuchen und Tierschutz",
@@ -5945,7 +5945,7 @@
   },
   {
    "slug": "926-712-1",
-   "path": "926-712-1",
+   "path": "9/926-712-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Festsetzung der Tierhalterbeiträge für die kantonale Tierseuchenkasse",
@@ -5966,7 +5966,7 @@
   },
   {
    "slug": "931-12-wavso",
-   "path": "931-12-wavso",
+   "path": "9/931-12-wavso",
    "id": null,
    "eli": null,
    "title": "Waldverordnung",
@@ -5987,7 +5987,7 @@
   },
   {
    "slug": "931-72",
-   "path": "931-72",
+   "path": "9/931-72",
    "id": null,
    "eli": null,
    "title": "Verordnung über Waldfeststellung und Waldabstand",
@@ -6008,7 +6008,7 @@
   },
   {
    "slug": "940-12-vwag",
-   "path": "940-12-vwag",
+   "path": "9/940-12-vwag",
    "id": "GS GS 2015, 48",
    "eli": null,
    "title": "Verordnung zum Wirtschafts- und Arbeitsgesetz",
@@ -6029,7 +6029,7 @@
   },
   {
    "slug": "941-22-envso",
-   "path": "941-22-envso",
+   "path": "9/941-22-envso",
    "id": "GS GS 105",
    "eli": null,
    "title": "Verordnung zum Energiegesetz",
@@ -6050,7 +6050,7 @@
   },
   {
    "slug": "941-24-engvb",
-   "path": "941-24-engvb",
+   "path": "9/941-24-engvb",
    "id": "GS GS 92, 754",
    "eli": null,
    "title": "Verordnung zum Energiegesetz über Staatsbeiträge",
@@ -6071,7 +6071,7 @@
   },
   {
    "slug": "941-25-stromvg",
-   "path": "941-25-stromvg",
+   "path": "9/941-25-stromvg",
    "id": "GS GS 105",
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über die Stromversorgung",
@@ -6092,7 +6092,7 @@
   },
   {
    "slug": "941-26",
-   "path": "941-26",
+   "path": "9/941-26",
    "id": "GS GS 2022, 47",
    "eli": null,
    "title": "Einführungsverordnung zum Bundesgesetz über dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter",
@@ -6113,7 +6113,7 @@
   },
   {
    "slug": "111-23",
-   "path": "111-23",
+   "path": "1/111-23",
    "id": null,
    "eli": null,
    "title": "Bereinigung der Wappen der Bezirke des Kantons Solothurn",
@@ -6134,7 +6134,7 @@
   },
   {
    "slug": "114-2-infodv",
-   "path": "114-2-infodv",
+   "path": "1/114-2-infodv",
    "id": null,
    "eli": null,
    "title": "Informations- und Datenschutzverordnung",
@@ -6155,7 +6155,7 @@
   },
   {
    "slug": "121-27-ipk",
-   "path": "121-27-ipk",
+   "path": "1/121-27-ipk",
    "id": "GS GS 2021, 29",
    "eli": null,
    "title": "Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz",
@@ -6176,7 +6176,7 @@
   },
   {
    "slug": "121-211",
-   "path": "121-211",
+   "path": "1/121-211",
    "id": null,
    "eli": null,
    "title": "Pflichtenheft für die Sachkommissionen des Kantonsrates von Solothurn",
@@ -6197,7 +6197,7 @@
   },
   {
    "slug": "121-212",
-   "path": "121-212",
+   "path": "1/121-212",
    "id": null,
    "eli": null,
    "title": "Pflichtenheft für die Geschäftsprüfungskommission (GPK) des Kantonsrates von Solothurn",
@@ -6218,7 +6218,7 @@
   },
   {
    "slug": "121-213",
-   "path": "121-213",
+   "path": "1/121-213",
    "id": null,
    "eli": null,
    "title": "Pflichtenheft für die Finanzkommission (FIKO) des Kantonsrates von Solothurn",
@@ -6239,7 +6239,7 @@
   },
   {
    "slug": "121-214",
-   "path": "121-214",
+   "path": "1/121-214",
    "id": null,
    "eli": null,
    "title": "Pflichtenheft für die Justizkommission (JUKO) des Kantonsrates von Solothurn",
@@ -6260,7 +6260,7 @@
   },
   {
    "slug": "122-171",
-   "path": "122-171",
+   "path": "1/122-171",
    "id": "GS GS 99, 166",
    "eli": null,
    "title": "Vereinbarung über die Nordwestschweizer Regierungskonferenz",
@@ -6281,7 +6281,7 @@
   },
   {
    "slug": "124-121",
-   "path": "124-121",
+   "path": "1/124-121",
    "id": "GS GS 76, 70",
    "eli": null,
    "title": "Entschädigungen für Einvernahmen bei Administrativ-Untersuchungen",
@@ -6302,7 +6302,7 @@
   },
   {
    "slug": "125-432-2",
-   "path": "125-432-2",
+   "path": "1/125-432-2",
    "id": "GS In der GS nicht publiziert.",
    "eli": null,
    "title": "Doppelbesetzung des Amtsgerichtspräsidiums von Bucheggberg-Wasseramt",
@@ -6323,7 +6323,7 @@
   },
   {
    "slug": "125-434-1",
-   "path": "125-434-1",
+   "path": "1/125-434-1",
    "id": "GS GS 91, 217",
    "eli": null,
    "title": "Definitive Schaffung der Stelle eines dritten Amtsgerichtspräsidenten auf dem Richteramt Olten-Gösgen",
@@ -6344,7 +6344,7 @@
   },
   {
    "slug": "125-946-1",
-   "path": "125-946-1",
+   "path": "1/125-946-1",
    "id": "GS GS 84, 13",
    "eli": null,
    "title": "Vereinigung des Sekretariats des Kantonalen Steuergerichtes mit dem Sekretariat der Kantonalen Schätzungskommission",
@@ -6365,7 +6365,7 @@
   },
   {
    "slug": "131-3",
-   "path": "131-3",
+   "path": "1/131-3",
    "id": null,
    "eli": null,
    "title": "Verzeichnis der solothurnischen Gemeinden",
@@ -6386,7 +6386,7 @@
   },
   {
    "slug": "131-732",
-   "path": "131-732",
+   "path": "1/131-732",
    "id": "GS GS 2015, 44",
    "eli": null,
    "title": "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2026",
@@ -6407,7 +6407,7 @@
   },
   {
    "slug": "212-15",
-   "path": "212-15",
+   "path": "2/212-15",
    "id": "GS GS 2017, 7",
    "eli": null,
    "title": "Vereinbarung der Kantone Aargau und Solothurn über die BVG-Aufsicht",
@@ -6428,7 +6428,7 @@
   },
   {
    "slug": "212-473-91",
-   "path": "212-473-91",
+   "path": "2/212-473-91",
    "id": "GS GS 86,455",
    "eli": null,
    "title": "Gebührentarif für die Nachführung der Vermessungswerke",
@@ -6449,7 +6449,7 @@
   },
   {
    "slug": "212-477-2",
-   "path": "212-477-2",
+   "path": "2/212-477-2",
    "id": "GS GS 94, 90",
    "eli": null,
    "title": "Amtliche Vermessung: Unterteilung des Kantonsgebietes in Nachführungskreise",
@@ -6470,7 +6470,7 @@
   },
   {
    "slug": "212-478-3",
-   "path": "212-478-3",
+   "path": "2/212-478-3",
    "id": "GS GS 84, 314",
    "eli": null,
    "title": "Allgemeine Revision der Katasterschätzung",
@@ -6491,7 +6491,7 @@
   },
   {
    "slug": "212-478-31",
-   "path": "212-478-31",
+   "path": "2/212-478-31",
    "id": "GS GS 88, 770",
    "eli": null,
    "title": "Inkraftsetzung der allgemeinen Revision der Katasterschätzung",
@@ -6512,7 +6512,7 @@
   },
   {
    "slug": "221-2-eg-zpo",
-   "path": "221-2-eg-zpo",
+   "path": "2/221-2-eg-zpo",
    "id": "GS GS 105, 61",
    "eli": null,
    "title": "Einführungsgesetz zur Schweizerischen Zivilprozessordnung",
@@ -6533,7 +6533,7 @@
   },
   {
    "slug": "321-3-eg-stpo",
-   "path": "321-3-eg-stpo",
+   "path": "3/321-3-eg-stpo",
    "id": "GS GS 105, 51",
    "eli": null,
    "title": "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung",
@@ -6554,7 +6554,7 @@
   },
   {
    "slug": "326-1",
-   "path": "326-1",
+   "path": "3/326-1",
    "id": "GS GS 92, 701",
    "eli": null,
    "title": "Übernahme der Schutzaufsicht durch den Kanton",
@@ -6575,7 +6575,7 @@
   },
   {
    "slug": "331-16-ho-jva",
-   "path": "331-16-ho-jva",
+   "path": "3/331-16-ho-jva",
    "id": "GS GS 2014, 9",
    "eli": null,
    "title": "Hausordnung für die Justizvollzugsanstalt des Kantons Solothurn",
@@ -6596,7 +6596,7 @@
   },
   {
    "slug": "331-17-ho-g",
-   "path": "331-17-ho-g",
+   "path": "3/331-17-ho-g",
    "id": "GS GS 2014, 10",
    "eli": null,
    "title": "Hausordnung für die Gefängnisse des Kantons Solothurn",
@@ -6617,7 +6617,7 @@
   },
   {
    "slug": "411-29-interkantonale-spitalschulvereinbarung-isv",
-   "path": "411-29-interkantonale-spitalschulvereinbarung-isv",
+   "path": "4/411-29-interkantonale-spitalschulvereinbarung-isv",
    "id": "GS GS 2026, 7",
    "eli": null,
    "title": "Interkantonale Vereinbarung für schulische Angebote in Spitälern",
@@ -6638,7 +6638,7 @@
   },
   {
    "slug": "411-214-1-harmos-konkordat",
-   "path": "411-214-1-harmos-konkordat",
+   "path": "4/411-214-1-harmos-konkordat",
    "id": "GS GS 105, 240",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule",
@@ -6659,7 +6659,7 @@
   },
   {
    "slug": "411-251",
-   "path": "411-251",
+   "path": "4/411-251",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen",
@@ -6680,7 +6680,7 @@
   },
   {
    "slug": "411-261-interkantonale-universitatsvereinbarung-iuv",
-   "path": "411-261-interkantonale-universitatsvereinbarung-iuv",
+   "path": "4/411-261-interkantonale-universitatsvereinbarung-iuv",
    "id": "GS GS 94, 523",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen",
@@ -6701,7 +6701,7 @@
   },
   {
    "slug": "411-263-2-hfsv",
-   "path": "411-263-2-hfsv",
+   "path": "4/411-263-2-hfsv",
    "id": "GS GS 2012, 70",
    "eli": null,
    "title": "Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen",
@@ -6722,7 +6722,7 @@
   },
   {
    "slug": "411-265-hochschulkonkordat",
-   "path": "411-265-hochschulkonkordat",
+   "path": "4/411-265-hochschulkonkordat",
    "id": "GS GS 2015, 11",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich",
@@ -6743,7 +6743,7 @@
   },
   {
    "slug": "411-271-ilz-statut",
-   "path": "411-271-ilz-statut",
+   "path": "4/411-271-ilz-statut",
    "id": "GS GS 2012, 91",
    "eli": null,
    "title": "Statut der Interkantonalen Lehrmittelzentrale ilz",
@@ -6764,7 +6764,7 @@
   },
   {
    "slug": "413-414",
-   "path": "413-414",
+   "path": "4/413-414",
    "id": "GS GS 2016, 10",
    "eli": null,
    "title": "Vertrag zwischen den Kantonen Basel-Landschaft und Solothurn über die Abgeltung von Schulbesuchen von Schülerinnen und Schülern aus Dornach an der Sekundarschule, Anforderungsniveau P, in den Sekundarschulkreisen Birseck und Laufental des Kantons Basel-Landschaft",
@@ -6785,7 +6785,7 @@
   },
   {
    "slug": "414-116-2",
-   "path": "414-116-2",
+   "path": "4/414-116-2",
    "id": "GS GS 86, 694",
    "eli": null,
    "title": "Errichtung und Betrieb des Regionalen Gymnasiums Laufental-Thierstein in Laufen",
@@ -6806,7 +6806,7 @@
   },
   {
    "slug": "414-116-21",
-   "path": "414-116-21",
+   "path": "4/414-116-21",
    "id": null,
    "eli": null,
    "title": "Vertrag über das Regionale Gymnasium Laufental-Thierstein",
@@ -6827,7 +6827,7 @@
   },
   {
    "slug": "414-481-ado-mittelschulen",
-   "path": "414-481-ado-mittelschulen",
+   "path": "4/414-481-ado-mittelschulen",
    "id": null,
    "eli": null,
    "title": "Absenzen- und Disziplinarordnung der kantonalen Mittelschulen",
@@ -6848,7 +6848,7 @@
   },
   {
    "slug": "416-211",
-   "path": "416-211",
+   "path": "4/416-211",
    "id": "GS GS 84, 206",
    "eli": null,
    "title": "Einführung der Akademischen Berufsberatung",
@@ -6869,7 +6869,7 @@
   },
   {
    "slug": "416-327",
-   "path": "416-327",
+   "path": "4/416-327",
    "id": "GS In der GS nicht publiziert.",
    "eli": null,
    "title": "Führung eines Lehrateliers für Damenschneiderinnen im Neubau des Berufsbildungszentrums Olten",
@@ -6890,7 +6890,7 @@
   },
   {
    "slug": "416-353-13",
-   "path": "416-353-13",
+   "path": "4/416-353-13",
    "id": null,
    "eli": null,
    "title": "Absenzen- und Disziplinarordnung der kantonalen Berufsfachschulen",
@@ -6911,7 +6911,7 @@
   },
   {
    "slug": "416-962",
-   "path": "416-962",
+   "path": "4/416-962",
    "id": "GS GS 95, 328",
    "eli": null,
    "title": "Beitritt zur revidierten Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich",
@@ -6932,7 +6932,7 @@
   },
   {
    "slug": "423-71",
-   "path": "423-71",
+   "path": "4/423-71",
    "id": "GS GS 1, 556",
    "eli": null,
    "title": "Wiedereinsetzung der Klöster in die Selbstverwaltung ihrer Güter",
@@ -6953,7 +6953,7 @@
   },
   {
    "slug": "423-541",
-   "path": "423-541",
+   "path": "4/423-541",
    "id": "GS GS 70, 245",
    "eli": null,
    "title": "Gesetz über die Prüfungen der Pfarrgeistlichen",
@@ -6974,7 +6974,7 @@
   },
   {
    "slug": "423-582-1",
-   "path": "423-582-1",
+   "path": "4/423-582-1",
    "id": "GS GS 92, 72",
    "eli": null,
    "title": "Änderung der versicherten Besoldung in der Alters, und Invalidenversicherung der römisch, katholischen Weltgeistlichen",
@@ -6995,7 +6995,7 @@
   },
   {
    "slug": "423-751",
-   "path": "423-751",
+   "path": "4/423-751",
    "id": "GS GS 1, 557",
    "eli": null,
    "title": "Novizenaufnahme für Frauenklöster",
@@ -7016,7 +7016,7 @@
   },
   {
    "slug": "423-761",
-   "path": "423-761",
+   "path": "4/423-761",
    "id": "GS GS 1, 556",
    "eli": null,
    "title": "Wiedereröffnung des Kapuzinernoviziats",
@@ -7037,7 +7037,7 @@
   },
   {
    "slug": "423-772",
-   "path": "423-772",
+   "path": "4/423-772",
    "id": "GS GS 85, 151",
    "eli": null,
    "title": "Volksbeschluss über das Kloster Mariastein",
@@ -7058,7 +7058,7 @@
   },
   {
    "slug": "424-581-1",
-   "path": "424-581-1",
+   "path": "4/424-581-1",
    "id": null,
    "eli": null,
    "title": "Errichtung einer Pensionskasse für die christkatholischen und evangelisch-reformierten Geistlichen des Kantons Solothurn",
@@ -7079,7 +7079,7 @@
   },
   {
    "slug": "434-311",
-   "path": "434-311",
+   "path": "4/434-311",
    "id": "GS GS 71, 338",
    "eli": null,
    "title": "Errichtung einer öffentlich-rechtlichen Stiftung für die Zentralbibliothek Solothurn",
@@ -7100,7 +7100,7 @@
   },
   {
    "slug": "434-313",
-   "path": "434-313",
+   "path": "4/434-313",
    "id": "GS GS 93, 703",
    "eli": null,
    "title": "Statuten der Stiftung der Zentralbibliothek Solothurn",
@@ -7121,7 +7121,7 @@
   },
   {
    "slug": "435-145",
-   "path": "435-145",
+   "path": "4/435-145",
    "id": "GS GS 85, 745",
    "eli": null,
    "title": "Unterschutzstellung der erratischen Blöcke",
@@ -7142,7 +7142,7 @@
   },
   {
    "slug": "511-155-1",
-   "path": "511-155-1",
+   "path": "5/511-155-1",
    "id": "GS GS 2019, 51",
    "eli": null,
    "title": "Vereinbarung über die Zusammenarbeit und die Kompetenzabgrenzung zwischen der Polizei Kanton Solothurn und den Stadtpolizeien Grenchen und Solothurn",
@@ -7163,7 +7163,7 @@
   },
   {
    "slug": "511-511-ikapol",
-   "path": "511-511-ikapol",
+   "path": "5/511-511-ikapol",
    "id": "GS GS 101, 115",
    "eli": null,
    "title": "Vereinbarung über die interkantonalen Polizeieinsätze",
@@ -7184,7 +7184,7 @@
   },
   {
    "slug": "511-513",
-   "path": "511-513",
+   "path": "5/511-513",
    "id": "GS GS 2013, 44",
    "eli": null,
    "title": "Verwaltungsvereinbarung zwischen dem Kanton Solothurn und der Schweizerischen Eidgenossenschaft, vertreten durch das Finanzdepartement, über die Zusammenarbeit zwischen der Polizei Kanton Solothurn und dem Grenzwachtkorps bzw. der Eidgenössischen Zollverwaltung",
@@ -7205,7 +7205,7 @@
   },
   {
    "slug": "511-514",
-   "path": "511-514",
+   "path": "5/511-514",
    "id": "GS GS 103, 75",
    "eli": null,
    "title": "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -7226,7 +7226,7 @@
   },
   {
    "slug": "511-551-2",
-   "path": "511-551-2",
+   "path": "5/511-551-2",
    "id": null,
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Aargau und Solothurn über die Autobahnpolizei auf der N1",
@@ -7247,7 +7247,7 @@
   },
   {
    "slug": "511-553",
-   "path": "511-553",
+   "path": "5/511-553",
    "id": "GS GS 2022, 48",
    "eli": null,
    "title": "Interkantonale bzw. interbehördliche Vereinbarung über den Datenaustausch zum Betrieb von Lage- und Analysesystemen im Bereich der seriellen Kriminalität",
@@ -7268,7 +7268,7 @@
   },
   {
    "slug": "512-354",
-   "path": "512-354",
+   "path": "5/512-354",
    "id": "GS GS 89, 253",
    "eli": null,
    "title": "Abteilung Administrativmassnahmen im Strassenverkehr",
@@ -7289,7 +7289,7 @@
   },
   {
    "slug": "513-633-1-ikv-2020",
-   "path": "513-633-1-ikv-2020",
+   "path": "5/513-633-1-ikv-2020",
    "id": "GS GS 2020, 95",
    "eli": null,
    "title": "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen",
@@ -7310,7 +7310,7 @@
   },
   {
    "slug": "513-633-5-gsk",
-   "path": "513-633-5-gsk",
+   "path": "5/513-633-5-gsk",
    "id": "GS GS 2020, 52",
    "eli": null,
    "title": "Gesamtschweizerisches Geldspielkonkordat",
@@ -7331,7 +7331,7 @@
   },
   {
    "slug": "614-171-2",
-   "path": "614-171-2",
+   "path": "6/614-171-2",
    "id": "GS GS 78, 31",
    "eli": null,
    "title": "Beitritt des Kantons Solothurn zum Konkordat über den Ausschluss von Steuerabkommen vom 10. Dezember 1948",
@@ -7352,7 +7352,7 @@
   },
   {
    "slug": "614-175-62",
-   "path": "614-175-62",
+   "path": "6/614-175-62",
    "id": "GS GS 90, 452",
    "eli": null,
    "title": "Genehmigung der Schweizerisch-französischen Vereinbarung über die Besteuerung der Erwerbseinkünfte von Grenzgängern",
@@ -7373,7 +7373,7 @@
   },
   {
    "slug": "614-352-103",
-   "path": "614-352-103",
+   "path": "6/614-352-103",
    "id": "GS GS 2018, 23",
    "eli": null,
    "title": "Gegenrechtsvereinbarung zwischen den Kantonen Solothurn und Waadt über die Befreiung von der Erbschafts- und Schenkungssteuer",
@@ -7394,7 +7394,7 @@
   },
   {
    "slug": "615-11-gt",
-   "path": "615-11-gt",
+   "path": "6/615-11-gt",
    "id": "GS GS 2016, 8",
    "eli": null,
    "title": "Gebührentarif",
@@ -7415,7 +7415,7 @@
   },
   {
    "slug": "618-112-21",
-   "path": "618-112-21",
+   "path": "6/618-112-21",
    "id": "GS [unbekannt]",
    "eli": null,
    "title": "Änderung der einheitlichen Grundlage für die Gebäudeversicherungswerte",
@@ -7436,7 +7436,7 @@
   },
   {
    "slug": "618-112-23",
-   "path": "618-112-23",
+   "path": "6/618-112-23",
    "id": "GS GS 105",
    "eli": null,
    "title": "Anpassung der Versicherungswerte an die Baukosten: Index für 2025",
@@ -7457,7 +7457,7 @@
   },
   {
    "slug": "618-115-1",
-   "path": "618-115-1",
+   "path": "6/618-115-1",
    "id": "GS GS 87, 633",
    "eli": null,
    "title": "Beitritt der Solothurnischen Gebäudeversicherung zum Schweizerischen Pool für Erdbebenversicherung",
@@ -7478,7 +7478,7 @@
   },
   {
    "slug": "618-181",
-   "path": "618-181",
+   "path": "6/618-181",
    "id": "GS GS 2014, 17",
    "eli": null,
    "title": "Prämientarif der Solothurnischen Gebäudeversicherung",
@@ -7499,7 +7499,7 @@
   },
   {
    "slug": "624-122",
-   "path": "624-122",
+   "path": "6/624-122",
    "id": "GS GS 86, 457",
    "eli": null,
    "title": "Gesetz über das Salzregal und den Beitritt zur Interkantonalen Vereinbarung über den Salzverkauf in der Schweiz",
@@ -7520,7 +7520,7 @@
   },
   {
    "slug": "624-512",
-   "path": "624-512",
+   "path": "6/624-512",
    "id": "GS [unbekannt]",
    "eli": null,
    "title": "Beteiligung des Kantons an der Aktiengesellschaft Vereinigte Schweizerische Rheinsalinen",
@@ -7541,7 +7541,7 @@
   },
   {
    "slug": "625-711",
-   "path": "625-711",
+   "path": "6/625-711",
    "id": "GS --",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Bern und Solothurn betreffend die Fischerei in den Grenzgewässern der Aare",
@@ -7562,7 +7562,7 @@
   },
   {
    "slug": "625-721",
-   "path": "625-721",
+   "path": "6/625-721",
    "id": "GS --",
    "eli": null,
    "title": "Übereinkunft über die Ausübung der Fischerei in der Aare, soweit diese die Grenze zwischen den Kantonen Aargau und Solothurn bildet",
@@ -7583,7 +7583,7 @@
   },
   {
    "slug": "711-64-ivhb",
-   "path": "711-64-ivhb",
+   "path": "7/711-64-ivhb",
    "id": "GS GS 2011, 69",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe",
@@ -7604,7 +7604,7 @@
   },
   {
    "slug": "711-181",
-   "path": "711-181",
+   "path": "7/711-181",
    "id": "GS GS 2026, 22",
    "eli": null,
    "title": "Übergangsverordnung zu Artikel 5a des Bundesgesetzes über die Raumplanung (Abbruchprämie)",
@@ -7625,7 +7625,7 @@
   },
   {
    "slug": "721-532-ivob",
-   "path": "721-532-ivob",
+   "path": "7/721-532-ivob",
    "id": "GS GS 2021, 37",
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
@@ -7646,7 +7646,7 @@
   },
   {
    "slug": "728-121",
-   "path": "728-121",
+   "path": "7/728-121",
    "id": "GS GS 72, 401",
    "eli": null,
    "title": "Korrektion der Dünnern zwischen Oensingen und Olten",
@@ -7667,7 +7667,7 @@
   },
   {
    "slug": "734-411",
-   "path": "734-411",
+   "path": "7/734-411",
    "id": "GS GS 82, 470",
    "eli": null,
    "title": "Ausbau des Autokurses Solothurn-Wasseramt (ASW) mit neuer staatlicher Kapitalbeteiligung",
@@ -7688,7 +7688,7 @@
   },
   {
    "slug": "734-421",
-   "path": "734-421",
+   "path": "7/734-421",
    "id": "GS GS 69, 39",
    "eli": null,
    "title": "Staatliche Beteiligung an der Automobilverbindung Olten-Lostorf-Stüsslingen",
@@ -7709,7 +7709,7 @@
   },
   {
    "slug": "734-431",
-   "path": "734-431",
+   "path": "7/734-431",
    "id": "GS GS 86, 65",
    "eli": null,
    "title": "Staatliche Beteiligung an der Stadtomnibus Olten AG",
@@ -7730,7 +7730,7 @@
   },
   {
    "slug": "734-432",
-   "path": "734-432",
+   "path": "7/734-432",
    "id": "GS GS 94, 470",
    "eli": null,
    "title": "Zustimmung zur Fusion der Automobilgesellschaft Gösgeramt (AGO) und der Stadtomnibus Olten (SOO)",
@@ -7751,7 +7751,7 @@
   },
   {
    "slug": "734-441",
-   "path": "734-441",
+   "path": "7/734-441",
    "id": "GS GS 86, 560",
    "eli": null,
    "title": "Staatliche Beteiligung am Busbetrieb Grenchen und Umgebung",
@@ -7772,7 +7772,7 @@
   },
   {
    "slug": "734-451",
-   "path": "734-451",
+   "path": "7/734-451",
    "id": "GS GS 86, 669",
    "eli": null,
    "title": "Staatliche Beteiligung am Busbetrieb Aarau (BBA)",
@@ -7793,7 +7793,7 @@
   },
   {
    "slug": "735-411",
-   "path": "735-411",
+   "path": "7/735-411",
    "id": "GS GS 72, 68",
    "eli": null,
    "title": "Staatliche Beteiligung an der Elektrifikation der Solothurn-Münster-Bahn und der Emmental-Bahn",
@@ -7814,7 +7814,7 @@
   },
   {
    "slug": "735-441",
-   "path": "735-441",
+   "path": "7/735-441",
    "id": "GS GS 64, 357",
    "eli": null,
    "title": "Staatliche Beteiligung an der Strassenbahn Niederbipp-Solothurn",
@@ -7835,7 +7835,7 @@
   },
   {
    "slug": "735-451",
-   "path": "735-451",
+   "path": "7/735-451",
    "id": "GS GS 64, 514",
    "eli": null,
    "title": "Staatliche Beteiligung an der Weiterführung der Birsigtalbahn von Flüh bis Rodersdorf",
@@ -7856,7 +7856,7 @@
   },
   {
    "slug": "735-452",
-   "path": "735-452",
+   "path": "7/735-452",
    "id": "GS [unbekannt]",
    "eli": null,
    "title": "Zustimmung zur Fusion von 4 basellandschaftlichen Vorortsbahngesellschaften und Gründung der Baselland Transport AG (BLT)",
@@ -7877,7 +7877,7 @@
   },
   {
    "slug": "735-453",
-   "path": "735-453",
+   "path": "7/735-453",
    "id": "GS [unbekannt]",
    "eli": null,
    "title": "Technische und finanzielle Sanierung der ehemaligen Birseckbahn (Linie 10 der Baselland Transport AG), 2. Etappe",
@@ -7898,7 +7898,7 @@
   },
   {
    "slug": "737-121",
-   "path": "737-121",
+   "path": "7/737-121",
    "id": "GS GS 77, 178",
    "eli": null,
    "title": "Staatliche Beteiligung am Regionalflugplatz Jura in Grenchen",
@@ -7919,7 +7919,7 @@
   },
   {
    "slug": "813-161-vereinbarung-ethikkommission-nordwest-und-zentralschweiz-eknz",
-   "path": "813-161-vereinbarung-ethikkommission-nordwest-und-zentralschweiz-eknz",
+   "path": "8/813-161-vereinbarung-ethikkommission-nordwest-und-zentralschweiz-eknz",
    "id": "GS GS 2013, 60",
    "eli": null,
    "title": "Vereinbarung über die Einsetzung einer gemeinsamen Ethikkommission Nordwest- und Zentralschweiz",
@@ -7940,7 +7940,7 @@
   },
   {
    "slug": "821-321-nav-hauswirtschaft",
-   "path": "821-321-nav-hauswirtschaft",
+   "path": "8/821-321-nav-hauswirtschaft",
    "id": null,
    "eli": null,
    "title": "Normalarbeitsvertrag für Arbeitnehmer und Arbeitnehmerinnen in der Hauswirtschaft",
@@ -7961,7 +7961,7 @@
   },
   {
    "slug": "821-322",
-   "path": "821-322",
+   "path": "8/821-322",
    "id": null,
    "eli": null,
    "title": "Normalarbeitsvertrag für Arbeitnehmer in der Landwirtschaft",
@@ -7982,7 +7982,7 @@
   },
   {
    "slug": "835-1",
-   "path": "835-1",
+   "path": "8/835-1",
    "id": null,
    "eli": null,
    "title": "Verwaltungskostenbeiträge der Ausgleichskasse des Kantons Solothurn (AKSO)",
@@ -8003,7 +8003,7 @@
   },
   {
    "slug": "837-33-ivse",
-   "path": "837-33-ivse",
+   "path": "8/837-33-ivse",
    "id": "GS --",
    "eli": null,
    "title": "Interkantonale Vereinbarung für soziale Einrichtungen",
@@ -8024,7 +8024,7 @@
   },
   {
    "slug": "926-21",
-   "path": "926-21",
+   "path": "9/926-21",
    "id": "GS GS 104, 119",
    "eli": null,
    "title": "Vereinbarung über die Zusammenarbeit zwischen dem Kanton Solothurn und dem Kanton Basel-Landschaft betreffend den Vollzug von Massnahmen im Rebbau",
@@ -8045,7 +8045,7 @@
   },
   {
    "slug": "926-711-tssv",
-   "path": "926-711-tssv",
+   "path": "9/926-711-tssv",
    "id": null,
    "eli": null,
    "title": "Tierseuchen- und Tierschutz-Verordnung",
@@ -8066,7 +8066,7 @@
   },
   {
    "slug": "943-11-ivth",
-   "path": "943-11-ivth",
+   "path": "9/943-11-ivth",
    "id": "GS GS 95, 247",
    "eli": null,
    "title": "Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse",
