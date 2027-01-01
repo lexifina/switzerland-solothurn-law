@@ -8,3 +8,4 @@ e) vorsorgliche Massnahmen (Art. 445 ZGB) und andere Zwischenentscheide 200-2'00
 f) Anordnung einer Verfahrensvertretung mitsamt Ernennung der Beistandsperson (Art. 314abis ZGB, Art. 449a ZGB) 200-2'000
 g) Ernennung eines Beistandes bzw. Ersatzbeistandes oder Regelung der Angelegenheit durch die Kindes- und Erwachsenenschutzbehörde selbst (Art. 306 Abs. 2 ZGB, Art. 403 Abs. 1 ZGB) 200-2'000
 h) schriftliche Auskünfte über das Bestehen oder Nichtbestehen einer Massnahme sowie über die Regelung der elterlichen Sorge gegenüber Privatpersonen und privaten Unternehmen (Art. 451 Abs. 2 ZGB) 20
+i) Bewilligungen und Entscheide im Zusammenhang mit der Verordnung über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft (VBVV) vom 23. August 2023 200-2'000

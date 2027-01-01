@@ -13,8 +13,9 @@
 #### 2.2.9. Hochbau
 #### 2.2.9bis. Kindes- und Erwachsenenschutz
 #### 2.2.10. Landwirtschaft
-#### 2.2.11. Migration
+#### 2.2.11. Migration und Ausweise
 #### 2.2.12. Öffentliche Sicherheit
+#### 2.2.12.bis Strassenverkehrsamt
 #### 2.2.13. Raumplanung
 #### 2.2.14. Soziale Sicherheit
 #### 2.2.15. Staatskanzlei
