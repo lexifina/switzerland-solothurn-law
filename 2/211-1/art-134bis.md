@@ -1,6 +1,6 @@
 # § 134bis III. Präsidium
 1 Der Präsident
-a) leitet die Kindes- und Erwachsenenschutzbehörde administrativ und übt gegenüber den übrigen Behördenmitgliedern die Vorgesetztenfunktion in personalrechtlichen Belangen aus;
+a) leitet die Kindes- und Erwachsenenschutzbehörde administrativ und übt gegenüber den übrigen Behördenmitgliedern sowie dem Sekretariat die Vorgesetztenfunktion in personalrechtlichen Belangen aus;
 b) plant die Sitzungen und sorgt für einen ordnungsgemässen Geschäftsgang;
 c) teilt die Geschäfte zu;
 d) vertritt die Behörde nach aussen;
