@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Solothurn: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2027-01-02 15:07 UTC, Solothurn: Systematische Sammlung (bgs.so.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2027-01-02 16:39 UTC, Solothurn: Systematische Sammlung (bgs.so.ch): 132 Adressen gelesen; 4 hinzugefügt, 4 geändert, 2 entfernt; Änderungen gefunden; 6 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Solothurn: Systematische Sammlung (bgs.so.ch)](https://bgs.so.ch/) | `<act>/` | täglich | 2026-12-10 00:34 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
+| [Solothurn: Systematische Sammlung (bgs.so.ch)](https://bgs.so.ch/) | `<act>/` | täglich | 2027-01-02 16:39 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 16:36](checks/2027-01.md#ch-lexwork-solothurn-20270102t163639z) | lexwork-solothurn | 132 | 4 | 4 | 2 | 6 (0) | Änderungen gefunden | [10](https://github.com/lexifina/switzerland-solothurn-law/compare/3b2a86c4e2c4...d6bbf0a2aa26) |
 | [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-solothurn-20270102t150717z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2027-01-02 14:07](checks/2027-01.md#ch-lexwork-solothurn-20270102t140732z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2027-01-02 13:07](checks/2027-01.md#ch-lexwork-solothurn-20270102t130701z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |

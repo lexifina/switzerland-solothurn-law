@@ -1,35 +1,69 @@
 {
- "generated": "2027-01-02T15:15:26Z",
+ "generated": "2027-01-02T16:39:28Z",
  "latest": {
   "lexwork-solothurn|switzerland/solothurn/acts": {
-   "attempt": 8,
+   "attempt": 1,
    "audit": null,
-   "census": {},
-   "check_id": "ch-lexwork-solothurn-20270102T150717Z",
-   "commits": null,
+   "census": {
+    "checked": 391,
+    "current": 385,
+    "gone": 2,
+    "held": 391,
+    "pending": 4,
+    "source_in_scope": 542
+   },
+   "check_id": "ch-lexwork-solothurn-20270102T163639Z",
+   "commits": {
+    "count": 10,
+    "from": "3b2a86c4e2c478c36f491999ea025539da47651c",
+    "to": "d6bbf0a2aa260c9b642c781e8702418e88d57762"
+   },
    "corpus": "switzerland/solothurn/acts",
-   "error": "RuntimeError: switzerland-solothurn-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2027-01-02T15:07:21Z",
+   "error": null,
+   "finished": "2027-01-02T16:39:28Z",
    "flags": [],
-   "gap": 0,
-   "note": null,
-   "outcome": "failed",
+   "gap": 6,
+   "note": "every act's current version id in the collection's full index, against the ids of the versions compared word for word here; acts whose id changed are read whole",
+   "outcome": "changed",
    "published": {
-    "added": [],
-    "changed": [],
+    "added": [
+     "113-113",
+     "126-321",
+     "131-743",
+     "924-17"
+    ],
+    "changed": [
+     "125.12",
+     "131.1",
+     "711.18",
+     "931.11"
+    ],
     "removed": []
    },
-   "requests": 0,
-   "runner": "lawwatch switzerland (08a05acd17)",
+   "requests": 132,
+   "runner": "law updater",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
-    "changed": [],
-    "removed": []
+    "added": [
+     "113-113",
+     "126-321",
+     "131-743",
+     "924-17"
+    ],
+    "changed": [
+     "125.12",
+     "131.1",
+     "711.18",
+     "931.11"
+    ],
+    "removed": [
+     "614-61",
+     "614-81"
+    ]
    },
-   "snapshot": null,
+   "snapshot": "542 acts in force (bgs.so.ch)",
    "source": "lexwork-solothurn",
-   "started": "2027-01-02T15:07:17Z",
+   "started": "2027-01-02T16:36:39Z",
    "unexplained": 0,
    "verify": null
   }

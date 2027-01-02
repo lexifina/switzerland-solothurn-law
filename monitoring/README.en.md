@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Solothurn only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2027-01-02 15:07 UTC, Solothurn: systematic collection (bgs.so.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 16:39 UTC, Solothurn: systematic collection (bgs.so.ch): 132 addresses read; 4 added, 4 changed, 2 removed; changes found; 6 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Solothurn: systematic collection (bgs.so.ch)](https://bgs.so.ch/) | `<act>/` | daily | 2026-12-10 00:34 UTC | the check failed | watched |
+| [Solothurn: systematic collection (bgs.so.ch)](https://bgs.so.ch/) | `<act>/` | daily | 2027-01-02 16:39 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 16:36](checks/2027-01.md#ch-lexwork-solothurn-20270102t163639z) | lexwork-solothurn | 132 | 4 | 4 | 2 | 6 (0) | changes found | [10](https://github.com/lexifina/switzerland-solothurn-law/compare/3b2a86c4e2c4...d6bbf0a2aa26) |
 | [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-solothurn-20270102t150717z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2027-01-02 14:07](checks/2027-01.md#ch-lexwork-solothurn-20270102t140732z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2027-01-02 13:07](checks/2027-01.md#ch-lexwork-solothurn-20270102t130701z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
