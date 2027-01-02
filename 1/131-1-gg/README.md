@@ -1,6 +1,6 @@
 # Gemeindegesetz
 
-GG · 11 versions, from 2010-01-01 (latest in force: 2026-01-01) · <https://bgs.so.ch/app/de/texts_of_law/131.1>
+GG · 12 versions, from 2010-01-01 (latest in force: 2027-01-01) · <https://bgs.so.ch/app/de/texts_of_law/131.1>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -138,7 +138,7 @@ GG · 11 versions, from 2010-01-01 (latest in force: 2026-01-01) · <https://bgs
 | § 130 | [art-130.md](art-130.md) | 0 |  |
 | § 131 | [art-131.md](art-131.md) | 0 |  |
 | § 132 | [art-132.md](art-132.md) | 1 | 2016-01-01 |
-| § 133 | [art-133.md](art-133.md) | 0 |  |
+| § 133 | [art-133.md](art-133.md) | 1 | 2027-01-01 |
 | § 134 | [art-134.md](art-134.md) | 1 | 2016-01-01 |
 | § 135 | [art-135.md](art-135.md) | 0 |  |
 | § 135bis | [art-135bis.md](art-135bis.md) | 1 | 2016-01-01 |
@@ -167,7 +167,7 @@ GG · 11 versions, from 2010-01-01 (latest in force: 2026-01-01) · <https://bgs
 | § 154bis | [art-154bis.md](art-154bis.md) | 1 | 2016-01-01 |
 | § 155 | [art-155.md](art-155.md) | 0 |  |
 | § 156 | [art-156.md](art-156.md) | 1 | 2026-01-01 |
-| § 157 | [art-157.md](art-157.md) | 1 | 2026-01-01 |
+| § 157 | [art-157.md](art-157.md) | 2 | 2027-01-01 |
 | § 157bis | [art-157bis.md](art-157bis.md) | 1 | 2026-01-01 |
 | § 157ter | [art-157ter.md](art-157ter.md) | 1 | 2026-01-01 |
 | § 158 | [art-158.md](art-158.md) | 0 |  |
@@ -197,7 +197,7 @@ GG · 11 versions, from 2010-01-01 (latest in force: 2026-01-01) · <https://bgs
 | § 182 | [art-182.md](art-182.md) | 0 |  |
 | § 183 | [art-183.md](art-183.md) | 0 |  |
 | § 184 | [art-184.md](art-184.md) | 0 |  |
-| § 185 | [art-185.md](art-185.md) | 2 | 2026-01-01 |
+| § 185 | [art-185.md](art-185.md) | 3 | 2027-01-01 |
 | § 186 | [art-186.md](art-186.md) | 0 |  |
 | § 187 | [art-187.md](art-187.md) | 0 |  |
 | § 188 | [art-188.md](art-188.md) | 0 |  |

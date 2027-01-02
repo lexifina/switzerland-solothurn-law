@@ -1,6 +1,6 @@
 # Gesetz über die Gerichtsorganisation
 
-GO · 18 versions, from 2011-01-01 (latest in force: 2026-01-01) · <https://bgs.so.ch/app/de/texts_of_law/125.12>
+GO · 19 versions, from 2011-01-01 (latest in force: 2027-01-01) · <https://bgs.so.ch/app/de/texts_of_law/125.12>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -74,7 +74,7 @@ GO · 18 versions, from 2011-01-01 (latest in force: 2026-01-01) · <https://bgs
 | § 56 | [art-056.md](art-056.md) | 2 | 2020-09-01 |
 | § 57 | [art-057.md](art-057.md) | 0 |  |
 | § 58 | [art-058.md](art-058.md) | 1 | 2013-08-01 |
-| § 59 | [art-059.md](art-059.md) | 2 | 2013-08-01 |
+| § 59 | [art-059.md](art-059.md) | 3 | 2027-01-01 |
 | § 59bis | [art-059bis.md](art-059bis.md) | 0 |  |
 | § 59quater | [art-059quater.md](art-059quater.md) | 0 |  |
 | § 59ter | [art-059ter.md](art-059ter.md) | 0 |  |

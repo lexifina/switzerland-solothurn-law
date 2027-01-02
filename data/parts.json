@@ -443,9 +443,19 @@
   },
   "95-watch-2027-01-02.json": {
    "acts": [
-    "614-159-07"
+    "113-113",
+    "125-12-go",
+    "126-321",
+    "126-511-31",
+    "131-1-gg",
+    "131-743",
+    "411-251",
+    "436-11-kulturdenkmaler-verordnung",
+    "711-18-planungsausgleichsgesetz-pag",
+    "924-17",
+    "931-11"
    ],
-   "sha256": "0d67bd7076bd7f2069c7e2100d2373a059f401b89efaa13b43d2d07d5b30cd8a"
+   "sha256": "6dcc02d55d8310917cbfa1ad19bdad4f75ae6b68df8341703dd1fa6a3ec53410"
   }
  },
  "schema": 1
