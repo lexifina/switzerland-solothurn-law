@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Solothurn only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-29 15:07 UTC, Solothurn: systematic collection (bgs.so.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:07 UTC, Solothurn: systematic collection (bgs.so.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,24 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-solothurn-20270102t150717z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 14:07](checks/2027-01.md#ch-lexwork-solothurn-20270102t140732z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 13:07](checks/2027-01.md#ch-lexwork-solothurn-20270102t130701z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 12:08](checks/2027-01.md#ch-lexwork-solothurn-20270102t120855z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-solothurn-20270102t110635z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-solothurn-20270102t100638z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 08:07](checks/2027-01.md#ch-lexwork-solothurn-20270102t080757z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-solothurn-20270102t050039z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-solothurn-20270101t140830z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 13:07](checks/2027-01.md#ch-lexwork-solothurn-20270101t130738z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-solothurn-20270101t120721z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-solothurn-20270101t110720z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-solothurn-20270101t100720z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-solothurn-20270101t090727z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-solothurn-20270101t080724z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 05:19](checks/2027-01.md#ch-lexwork-solothurn-20270101t051944z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 11:09](checks/2026-12.md#ch-lexwork-solothurn-20261231t110945z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 05:17](checks/2026-12.md#ch-lexwork-solothurn-20261231t051714z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-solothurn-20261229t150704z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-solothurn-20261229t140714z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-solothurn-20261229t130713z) | lexwork-solothurn | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -126,10 +144,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 06:13](checks/2026-12.md#ch-lexwork-solothurn-20261206t061300z) | lexwork-solothurn | 63 | 0 | 0 | 0 | 151 (0) | no change | — |
 | [2026-12-05 06:03](checks/2026-12.md#ch-lexwork-solothurn-20261205t060308z) | lexwork-solothurn | 63 | 0 | 0 | 0 | 148 (0) | no change | — |
 | [2026-12-04 06:06](checks/2026-12.md#ch-lexwork-solothurn-20261204t060600z) | lexwork-solothurn | 116 | 0 | 0 | 0 | 149 (0) | no change | — |
-| [2026-12-03 06:05](checks/2026-12.md#ch-lexwork-solothurn-20261203t060502z) | lexwork-solothurn | 63 | 0 | 0 | 0 | 148 (0) | no change | — |
-| [2026-12-02 06:15](checks/2026-12.md#ch-lexwork-solothurn-20261202t061527z) | lexwork-solothurn | 63 | 0 | 0 | 0 | 149 (0) | no change | — |
-| [2026-12-01 06:41](checks/2026-12.md#ch-lexwork-solothurn-20261201t064100z) | lexwork-solothurn | 63 | 0 | 0 | 0 | 148 (0) | no change | — |
-| [2026-11-30 06:36](checks/2026-11.md#ch-lexwork-solothurn-20261130t063637z) | lexwork-solothurn | 100 | 0 | 0 | 0 | 152 (0) | no change | — |
 
 ## Check it yourself
 
