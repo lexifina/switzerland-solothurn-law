@@ -8143,7 +8143,7 @@
      "text_as_of": null,
      "units": 16,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/614.159.07/versions/3411",
-     "sha256": "18d9522f81153f7c6ed8bc8de53fe592eb5255276465d66e11907894f8d84e9b"
+     "sha256": "e4122e78d99d176e329717321c443b634ffbbb257cecd63c1d8258f3f349c639"
     },
     {
      "from": "2013-01-01",
@@ -8152,7 +8152,7 @@
      "text_as_of": null,
      "units": 16,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/614.159.07/versions/4048",
-     "sha256": "eb8f2ff68821823ddc2cd1d7dcbfea849090b21f1ea429093803fe257aab0935"
+     "sha256": "ff7ee4b2868a8d16c7da90eb84962c5e3cd8e5339da1d24dafd090baa4ef1683"
     },
     {
      "from": "2016-01-01",
@@ -8161,7 +8161,7 @@
      "text_as_of": null,
      "units": 16,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/614.159.07/versions/4435",
-     "sha256": "d036f5ecb0026cd58213331639b388dc3f62767f735dccffa50398480138d64f"
+     "sha256": "7553dbd25e93ee02897371d36c332d043f6a8769970bd46d7e3d7efdfae30bcb"
     },
     {
      "from": "2020-01-01",
@@ -8170,7 +8170,7 @@
      "text_as_of": null,
      "units": 16,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/614.159.07/versions/4882",
-     "sha256": "e9283d8bceb5a7845488434cf61aedd7f3d3969e374cfdfdb35d1402a1d5518f"
+     "sha256": "30490f1acffd25080b1a24232973316f0b9df0785a8e146708bf7e991254cdf4"
     },
     {
      "from": "2025-05-01",
@@ -8179,16 +8179,25 @@
      "text_as_of": null,
      "units": 16,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/614.159.07/versions/5546",
-     "sha256": "9460ad0482b63d75ea497ff9a16990ef9311cf70dbfe087e1eb66043875b7ab9"
+     "sha256": "f6ac3ed05f10d7f3f5145b336b149dab5f38a8dc2a2f91ca13df5a316eddb62f"
     },
     {
      "from": "2026-04-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 16,
+     "source_url": "https://bgs.so.ch/api/de/texts_of_law/614.159.07/versions/5636",
+     "sha256": "1d00313e960a11451b587786b2254a868687cde39ec752ac25876432bec2ba13"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 15,
+     "units": 16,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/614.159.07",
-     "sha256": "e320da61abccbbd48c4dba1d2376ad232a46fff4b4c67b90dad34f119428c438"
+     "sha256": "efa6f002ce2d83923bf9579dc3cdd8b8f66f189778d8d09dfdc2482b01a3cb61"
     }
    ]
   },

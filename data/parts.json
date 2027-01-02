@@ -443,23 +443,9 @@
   },
   "95-watch-2027-01-02.json": {
    "acts": [
-    "122-111-regierungs-und-verwaltungsorganisationsgesetz-rvog",
-    "131-732",
-    "211-1",
-    "321-3-eg-stpo",
-    "614-61",
-    "614-63-motorfahrzeug-und-schiffssteuergesetz",
-    "614-64-strassenverkehrsamtsverordnung-svav",
-    "614-81",
-    "615-11-gt",
-    "712-15-gwba",
-    "733-11",
-    "736-12",
-    "812-53",
-    "812-61-lsv-so",
-    "926-711-tssv"
+    "614-159-07"
    ],
-   "sha256": "a328a580db5110082b9b85a412d0e0edd2d798803169b7fac61ea5467a5c4bc4"
+   "sha256": "0d67bd7076bd7f2069c7e2100d2373a059f401b89efaa13b43d2d07d5b30cd8a"
   }
  },
  "schema": 1
