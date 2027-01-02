@@ -1,6 +1,6 @@
 # Gesetz über Wasser, Boden und Abfall
 
-GWBA · 2 versions, from 2010-01-01 (latest in force: 2018-01-01) · <https://bgs.so.ch/app/de/texts_of_law/712.15>
+GWBA · 3 versions, from 2010-01-01 (latest in force: 2027-01-01) · <https://bgs.so.ch/app/de/texts_of_law/712.15>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -86,7 +86,7 @@ GWBA · 2 versions, from 2010-01-01 (latest in force: 2018-01-01) · <https://bg
 | § 79 | [art-079.md](art-079.md) | 0 |  |
 | § 80 | [art-080.md](art-080.md) | 0 |  |
 | § 81 | [art-081.md](art-081.md) | 0 |  |
-| § 82 | [art-082.md](art-082.md) | 0 |  |
+| § 82 | [art-082.md](art-082.md) | 1 | 2027-01-01 |
 | § 83 | [art-083.md](art-083.md) | 0 |  |
 | § 84 | [art-084.md](art-084.md) | 0 |  |
 | § 85 | [art-085.md](art-085.md) | 1 | 2018-01-01 |

@@ -1,6 +1,6 @@
 # Tierseuchen- und Tierschutz-Verordnung
 
-TSSV · 2 versions, from 2007-08-01 (latest in force: 2017-10-01) · <https://bgs.so.ch/app/de/texts_of_law/926.711>
+TSSV · 3 versions, from 2007-08-01 (latest in force: 2027-01-01) · <https://bgs.so.ch/app/de/texts_of_law/926.711>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -31,7 +31,7 @@ TSSV · 2 versions, from 2007-08-01 (latest in force: 2017-10-01) · <https://bg
 | § 25 | [art-025.md](art-025.md) | 0 |  |
 | § 26 | [art-026.md](art-026.md) | 0 |  |
 | § 27 | [art-027.md](art-027.md) | 0 |  |
-| § 28 | [art-028.md](art-028.md) | 0 |  |
+| § 28 | [art-028.md](art-028.md) | 1 | 2027-01-01 |
 | § 29 | [art-029.md](art-029.md) | 0 |  |
 | § 30 | [art-030.md](art-030.md) | 0 |  |
 | § 31 | [art-031.md](art-031.md) | 0 |  |

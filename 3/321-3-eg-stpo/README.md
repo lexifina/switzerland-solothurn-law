@@ -1,6 +1,6 @@
 # Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung
 
-EG StPO · 11 versions, from 2011-01-01 (latest in force: 2024-01-01) · <https://bgs.so.ch/app/de/texts_of_law/321.3>
+EG StPO · 12 versions, from 2011-01-01 (latest in force: 2027-01-01) · <https://bgs.so.ch/app/de/texts_of_law/321.3>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -20,7 +20,7 @@ EG StPO · 11 versions, from 2011-01-01 (latest in force: 2024-01-01) · <https:
 | § 10bis | [art-010bis.md](art-010bis.md) | 1 | 2015-03-01 |
 | § 11 | [art-011.md](art-011.md) | 0 |  |
 | § 12 | [art-012.md](art-012.md) | 1 | 2016-07-01 |
-| § 13 | [art-013.md](art-013.md) | 2 | 2021-11-01 |
+| § 13 | [art-013.md](art-013.md) | 3 | 2027-01-01 |
 | § 14 | [art-014.md](art-014.md) | 0 |  |
 | § 15 | [art-015.md](art-015.md) | 0 |  |
 | § 16 | [art-016.md](art-016.md) | 0 |  |

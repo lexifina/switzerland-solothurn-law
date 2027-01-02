@@ -1,6 +1,6 @@
 # Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches
 
-BGS 211.1 · 13 versions, from 2011-01-01 (latest in force: 2025-01-01) · <https://bgs.so.ch/app/de/texts_of_law/211.1>
+BGS 211.1 · 14 versions, from 2011-01-01 (latest in force: 2027-01-01) · <https://bgs.so.ch/app/de/texts_of_law/211.1>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -131,7 +131,7 @@ BGS 211.1 · 13 versions, from 2011-01-01 (latest in force: 2025-01-01) · <http
 | § 110 | [art-110.md](art-110.md) | 0 |  |
 | § 111 | [art-111.md](art-111.md) | 0 |  |
 | § 112 | [art-112.md](art-112.md) | 0 |  |
-| § 113 | [art-113.md](art-113.md) | 1 | 2013-01-01 |
+| § 113 | [art-113.md](art-113.md) | 2 | 2027-01-01 |
 | § 114 | [art-114.md](art-114.md) | 0 |  |
 | § 114bis | [art-114bis.md](art-114bis.md) | 1 | 2013-01-01 |
 | § 115 | [art-115.md](art-115.md) | 1 | 2013-01-01 |
@@ -142,14 +142,15 @@ BGS 211.1 · 13 versions, from 2011-01-01 (latest in force: 2025-01-01) · <http
 | § 120 | [art-120.md](art-120.md) | 1 | 2013-01-01 |
 | § 121 | [art-121.md](art-121.md) | 1 | 2013-01-01 |
 | § 122 | [art-122.md](art-122.md) | 1 | 2013-01-01 |
-| § 123 | [art-123.md](art-123.md) | 1 | 2013-01-01 |
-| § 124 | [art-124.md](art-124.md) | 1 | 2013-01-01 |
+| § 123 | [art-123.md](art-123.md) | 2 | 2027-01-01 |
+| § 124 | [art-124.md](art-124.md) | 2 | 2027-01-01 |
 | § 125 | [art-125.md](art-125.md) | 1 | 2013-01-01 |
-| § 126 | [art-126.md](art-126.md) | 1 | 2013-01-01 |
+| § 126 | [art-126.md](art-126.md) | 2 | 2027-01-01 |
+| § 126bis | [art-126bis.md](art-126bis.md) | 1 | 2027-01-01 |
 | § 127 | [art-127.md](art-127.md) | 1 | 2013-01-01 |
 | § 127bis | [art-127bis.md](art-127bis.md) | 1 | 2013-01-01 |
-| § 128 | [art-128.md](art-128.md) | 1 | 2013-01-01 |
-| § 129 | [art-129.md](art-129.md) | 1 | 2013-01-01 |
+| § 128 | [art-128.md](art-128.md) | 2 | 2027-01-01 |
+| § 129 | [art-129.md](art-129.md) | 2 | 2027-01-01 |
 | § 130 | [art-130.md](art-130.md) | 1 | 2013-01-01 |
 | § 130bis | [art-130bis.md](art-130bis.md) | 1 | 2013-01-01 |
 | § 130quater | [art-130quater.md](art-130quater.md) | 1 | 2013-01-01 |
@@ -159,15 +160,16 @@ BGS 211.1 · 13 versions, from 2011-01-01 (latest in force: 2025-01-01) · <http
 | § 131bis | [art-131bis.md](art-131bis.md) | 1 | 2013-01-01 |
 | § 131quater | [art-131quater.md](art-131quater.md) | 1 | 2013-01-01 |
 | § 131ter | [art-131ter.md](art-131ter.md) | 1 | 2013-01-01 |
-| § 132 | [art-132.md](art-132.md) | 1 | 2013-01-01 |
-| § 133 | [art-133.md](art-133.md) | 1 | 2013-01-01 |
+| § 132 | [art-132.md](art-132.md) | 2 | 2027-01-01 |
+| § 133 | [art-133.md](art-133.md) | 2 | 2027-01-01 |
 | § 134 | [art-134.md](art-134.md) | 0 |  |
-| § 134bis | [art-134bis.md](art-134bis.md) | 1 | 2013-01-01 |
+| § 134bis | [art-134bis.md](art-134bis.md) | 2 | 2027-01-01 |
 | § 135 | [art-135.md](art-135.md) | 1 | 2013-01-01 |
 | § 136 | [art-136.md](art-136.md) | 1 | 2013-01-01 |
 | § 137 | [art-137.md](art-137.md) | 1 | 2013-01-01 |
-| § 138 | [art-138.md](art-138.md) | 1 | 2013-01-01 |
-| § 139 | [art-139.md](art-139.md) | 1 | 2013-01-01 |
+| § 138 | [art-138.md](art-138.md) | 2 | 2027-01-01 |
+| § 139 | [art-139.md](art-139.md) | 2 | 2027-01-01 |
+| § 139bis | [art-139bis.md](art-139bis.md) | 1 | 2027-01-01 |
 | § 140 | [art-140.md](art-140.md) | 1 | 2013-01-01 |
 | § 141 | [art-141.md](art-141.md) | 1 | 2013-01-01 |
 | § 142 | [art-142.md](art-142.md) | 2 | 2019-09-01 |
@@ -177,9 +179,10 @@ BGS 211.1 · 13 versions, from 2011-01-01 (latest in force: 2025-01-01) · <http
 | § 146 | [art-146.md](art-146.md) | 1 | 2013-01-01 |
 | § 147 | [art-147.md](art-147.md) | 1 | 2013-01-01 |
 | § 148 | [art-148.md](art-148.md) | 1 | 2013-01-01 |
-| § 149 | [art-149.md](art-149.md) | 1 | 2013-01-01 |
+| § 149 | [art-149.md](art-149.md) | 2 | 2027-01-01 |
 | § 150 | [art-150.md](art-150.md) | 1 | 2013-01-01 |
-| § 151 | [art-151.md](art-151.md) | 1 | 2013-01-01 |
+| § 150bis | [art-150bis.md](art-150bis.md) | 1 | 2027-01-01 |
+| § 151 | [art-151.md](art-151.md) | 2 | 2027-01-01 |
 | § 152 | [art-152.md](art-152.md) | 1 | 2013-01-01 |
 | § 153 | [art-153.md](art-153.md) | 1 | 2013-01-01 |
 | § 154 | [art-154.md](art-154.md) | 0 |  |
@@ -207,7 +210,7 @@ BGS 211.1 · 13 versions, from 2011-01-01 (latest in force: 2025-01-01) · <http
 | § 176 | [art-176.md](art-176.md) | 1 | 2013-01-01 |
 | § 177 | [art-177.md](art-177.md) | 0 |  |
 | § 178 | [art-178.md](art-178.md) | 0 |  |
-| § 179 | [art-179.md](art-179.md) | 0 |  |
+| § 179 | [art-179.md](art-179.md) | 1 | 2027-01-01 |
 | § 180 | [art-180.md](art-180.md) | 0 |  |
 | § 180bis | [art-180bis.md](art-180bis.md) | 0 |  |
 | § 181 | [art-181.md](art-181.md) | 0 |  |
@@ -215,11 +218,11 @@ BGS 211.1 · 13 versions, from 2011-01-01 (latest in force: 2025-01-01) · <http
 | § 183 | [art-183.md](art-183.md) | 1 | 2013-01-01 |
 | § 184 | [art-184.md](art-184.md) | 0 |  |
 | § 185 | [art-185.md](art-185.md) | 0 |  |
-| § 186 | [art-186.md](art-186.md) | 0 |  |
+| § 186 | [art-186.md](art-186.md) | 1 | 2027-01-01 |
 | § 187 | [art-187.md](art-187.md) | 0 |  |
 | § 188 | [art-188.md](art-188.md) | 0 |  |
-| § 189 | [art-189.md](art-189.md) | 0 |  |
-| § 190 | [art-190.md](art-190.md) | 0 |  |
+| § 189 | [art-189.md](art-189.md) | 1 | 2027-01-01 |
+| § 190 | [art-190.md](art-190.md) | 1 | 2027-01-01 |
 | § 191 | [art-191.md](art-191.md) | 1 | 2013-01-01 |
 | § 192 | [art-192.md](art-192.md) | 1 | 2025-01-01 |
 | § 192bis | [art-192bis.md](art-192bis.md) | 0 |  |
@@ -423,12 +426,13 @@ BGS 211.1 · 13 versions, from 2011-01-01 (latest in force: 2025-01-01) · <http
 | § 368septies | [art-368septies.md](art-368septies.md) | 0 |  |
 | § 368sexies | [art-368sexies.md](art-368sexies.md) | 0 |  |
 | § 368ter | [art-368ter.md](art-368ter.md) | 0 |  |
+| § 368undecies | [art-368undecies.md](art-368undecies.md) | 1 | 2027-01-01 |
 | § 369 | [art-369.md](art-369.md) | 0 |  |
 | § 370 | [art-370.md](art-370.md) | 0 |  |
 | § 371 | [art-371.md](art-371.md) | 0 |  |
 | § 372 | [art-372.md](art-372.md) | 0 |  |
 | § 373 | [art-373.md](art-373.md) | 0 |  |
 | § 374 | [art-374.md](art-374.md) | 0 |  |
-| Gliederung | [gliederung.md](gliederung.md) | 4 | 2021-01-01 |
+| Gliederung | [gliederung.md](gliederung.md) | 5 | 2027-01-01 |
 | Titel und Ingress | [ingress.md](ingress.md) | 0 |  |
 | Schlussformel | [schluss.md](schluss.md) | 0 |  |

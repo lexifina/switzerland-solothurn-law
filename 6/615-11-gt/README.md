@@ -1,6 +1,6 @@
 # Gebührentarif
 
-GT · 15 versions, from 2016-07-15 (latest in force: 2026-03-01) · <https://bgs.so.ch/app/de/texts_of_law/615.11>
+GT · 16 versions, from 2016-07-15 (latest in force: 2027-01-01) · <https://bgs.so.ch/app/de/texts_of_law/615.11>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -53,16 +53,17 @@ GT · 15 versions, from 2016-07-15 (latest in force: 2026-03-01) · <https://bgs
 | § 45 | [art-045.md](art-045.md) | 0 |  |
 | § 45bis | [art-045bis.md](art-045bis.md) | 1 | 2026-01-01 |
 | § 45quater | [art-045quater.md](art-045quater.md) | 1 | 2026-01-01 |
-| § 45quinquies | [art-045quinquies.md](art-045quinquies.md) | 1 | 2026-01-01 |
+| § 45quinquies | [art-045quinquies.md](art-045quinquies.md) | 2 | 2027-01-01 |
 | § 45sexies | [art-045sexies.md](art-045sexies.md) | 1 | 2026-01-01 |
-| § 45ter | [art-045ter.md](art-045ter.md) | 1 | 2026-01-01 |
+| § 45ter | [art-045ter.md](art-045ter.md) | 2 | 2027-01-01 |
 | § 46 | [art-046.md](art-046.md) | 0 |  |
 | § 47 | [art-047.md](art-047.md) | 0 |  |
 | § 48 | [art-048.md](art-048.md) | 0 |  |
 | § 49 | [art-049.md](art-049.md) | 0 |  |
 | § 50 | [art-050.md](art-050.md) | 0 |  |
 | § 51 | [art-051.md](art-051.md) | 0 |  |
-| § 52 | [art-052.md](art-052.md) | 1 | 2019-10-01 |
+| § 52 | [art-052.md](art-052.md) | 2 | 2027-01-01 |
+| § 52bis | [art-052bis.md](art-052bis.md) | 1 | 2027-01-01 |
 | § 53 | [art-053.md](art-053.md) | 0 |  |
 | § 54 | [art-054.md](art-054.md) | 0 |  |
 | § 55 | [art-055.md](art-055.md) | 0 |  |
@@ -86,6 +87,15 @@ GT · 15 versions, from 2016-07-15 (latest in force: 2026-03-01) · <https://bgs
 | § 72 | [art-072.md](art-072.md) | 2 | 2024-04-01 |
 | § 73 | [art-073.md](art-073.md) | 0 |  |
 | § 73bis | [art-073bis.md](art-073bis.md) | 1 | 2021-03-01 |
+| § 73decies | [art-073decies.md](art-073decies.md) | 1 | 2027-01-01 |
+| § 73novies | [art-073novies.md](art-073novies.md) | 1 | 2027-01-01 |
+| § 73octies | [art-073octies.md](art-073octies.md) | 1 | 2027-01-01 |
+| § 73quater | [art-073quater.md](art-073quater.md) | 1 | 2027-01-01 |
+| § 73quinquies | [art-073quinquies.md](art-073quinquies.md) | 1 | 2027-01-01 |
+| § 73septies | [art-073septies.md](art-073septies.md) | 1 | 2027-01-01 |
+| § 73sexies | [art-073sexies.md](art-073sexies.md) | 1 | 2027-01-01 |
+| § 73ter | [art-073ter.md](art-073ter.md) | 1 | 2027-01-01 |
+| § 73undecies | [art-073undecies.md](art-073undecies.md) | 1 | 2027-01-01 |
 | § 74 | [art-074.md](art-074.md) | 0 |  |
 | § 75 | [art-075.md](art-075.md) | 0 |  |
 | § 76 | [art-076.md](art-076.md) | 1 | 2026-03-01 |
@@ -138,7 +148,7 @@ GT · 15 versions, from 2016-07-15 (latest in force: 2026-03-01) · <https://bgs
 | § 118bis | [art-118bis.md](art-118bis.md) | 1 | 2017-10-01 |
 | § 119 | [art-119.md](art-119.md) | 0 |  |
 | § 120 | [art-120.md](art-120.md) | 0 |  |
-| § 121 | [art-121.md](art-121.md) | 0 |  |
+| § 121 | [art-121.md](art-121.md) | 1 | 2027-01-01 |
 | § 122 | [art-122.md](art-122.md) | 0 |  |
 | § 123 | [art-123.md](art-123.md) | 2 | 2024-01-01 |
 | § 124 | [art-124.md](art-124.md) | 0 |  |
@@ -184,6 +194,6 @@ GT · 15 versions, from 2016-07-15 (latest in force: 2026-03-01) · <https://bgs
 | § 160 | [art-160.md](art-160.md) | 0 |  |
 | § 161 | [art-161.md](art-161.md) | 0 |  |
 | § 162 | [art-162.md](art-162.md) | 0 |  |
-| Gliederung | [gliederung.md](gliederung.md) | 2 | 2026-01-01 |
+| Gliederung | [gliederung.md](gliederung.md) | 3 | 2027-01-01 |
 | Titel und Ingress | [ingress.md](ingress.md) | 1 | 2019-10-01 |
 | Schlussformel | [schluss.md](schluss.md) | 1 | 2024-04-01 |

@@ -597,7 +597,7 @@
      "text_as_of": null,
      "units": 34,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/122.111/versions/3696",
-     "sha256": "e5749d05f8c54f5e9026c60cfafccf96b653963987ef7edc7f75b246bd8d5bb8"
+     "sha256": "07a00c394d7294cff1265e49d9b39d63f28bba75cf1126230367484b7f5f7fdb"
     },
     {
      "from": "2013-01-01",
@@ -606,7 +606,7 @@
      "text_as_of": null,
      "units": 34,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/122.111/versions/4070",
-     "sha256": "16ad4101149ba706541de9f034414727ab49c7800310e461b4e11f04113b3e3f"
+     "sha256": "f018d7bafc3d7fbb96ce2a698ff77282e810e8e4a37903c97a6084bac6a87be9"
     },
     {
      "from": "2017-10-01",
@@ -615,16 +615,25 @@
      "text_as_of": null,
      "units": 34,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/122.111/versions/4627",
-     "sha256": "a5e3a1c4a4fc005af78576064a3607393500a02e31589ac5e103ad9b34eae149"
+     "sha256": "85b736d8a359c3a4a3ab057bc17e3fe112ee455a885efc5c0091b359c03a0c30"
     },
     {
      "from": "2025-08-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 37,
+     "source_url": "https://bgs.so.ch/api/de/texts_of_law/122.111/versions/5526",
+     "sha256": "d40d8c37cc32fc6308551bf6c6229da5c989eca815a34540759a3ee7abe444f7"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 37,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/122.111",
-     "sha256": "5d038dd1897cc3a9ea6b9680ba7a63ac9491968074f91bf6f7f1a8dc0a9b7ba8"
+     "sha256": "15ed176b08f589cab503f61a2aaf1c3d230ea8916e4329c21184e1219b5ed339"
     }
    ]
   },
@@ -1322,7 +1331,7 @@
      "text_as_of": null,
      "units": 414,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/3296",
-     "sha256": "b722b45916ce823ff079c2e29447f75866a6382831d7c070434740e6cfba640f"
+     "sha256": "7518f4306aae69f64ab0922e1e9d90cd2ed0f62b87b4489038deb328f163abc3"
     },
     {
      "from": "2012-01-01",
@@ -1331,7 +1340,7 @@
      "text_as_of": null,
      "units": 416,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/3924",
-     "sha256": "9b7526d628dc1aa5f6b5f67f1da337cef5a44f07fa5e07c84c5b14291f7e281a"
+     "sha256": "e3f2fc5ddb12c03cd6663d51e75738b2d19270ef0cbf34e7dfd4f78940f61bf7"
     },
     {
      "from": "2013-01-01",
@@ -1340,7 +1349,7 @@
      "text_as_of": null,
      "units": 418,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4067",
-     "sha256": "f5ed124b03a2c4a0dc26ecc3ad9c7b6d2c3ea2890d6b70ab7b1235a3508ba848"
+     "sha256": "d45b66d1dece8bd98f4a3be22620768ce05d1e0cceba82add0d132b94e89510d"
     },
     {
      "from": "2014-04-01",
@@ -1349,7 +1358,7 @@
      "text_as_of": null,
      "units": 418,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4286",
-     "sha256": "5f72dd754a8820e1c34c6ed5a4308982846f152f85a09199208f0c74c3bf3ad7"
+     "sha256": "bbc50a3a73f4c0f33031284217e8b922d279453833621a23fd7264f5b3cb7368"
     },
     {
      "from": "2015-03-01",
@@ -1358,7 +1367,7 @@
      "text_as_of": null,
      "units": 418,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4365",
-     "sha256": "087de3a65d2679fa92ab1294f2401a0aeec7e3edb9445aac11790e9f8a58888b"
+     "sha256": "0aecbf255eb8c5340a02c5ca1b8ebb7181e18bf7f06ade4dde708ab0cc4d4566"
     },
     {
      "from": "2016-01-01",
@@ -1367,7 +1376,7 @@
      "text_as_of": null,
      "units": 421,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4484",
-     "sha256": "4dc33fc69bf532f205dd55a85e17d5db0f74b3d15cb8a0c5e18e2b7bb3327c5d"
+     "sha256": "a28d92397e6c283f4bb9e48e8a842a3b3b08872d36e1b171da445c90cda0747f"
     },
     {
      "from": "2017-10-01",
@@ -1376,7 +1385,7 @@
      "text_as_of": null,
      "units": 422,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4653",
-     "sha256": "11eaa09fcc8a2c6070f562343818000b60238f97b7bfa3bcec3f7e6a0f1cd341"
+     "sha256": "04304935a741194bb8f9155785e009966f52eb8668200d69cf3179bee26dc9c5"
     },
     {
      "from": "2018-01-01",
@@ -1385,7 +1394,7 @@
      "text_as_of": null,
      "units": 428,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4812",
-     "sha256": "88ca135fa7c3d77bbc74a17bd9ad5815109c6e370d25e1c3813dba060a1611cb"
+     "sha256": "6b0c06889d8ef3011915a283c286e2382dec99013699168a263492a4a16f3582"
     },
     {
      "from": "2019-09-01",
@@ -1394,7 +1403,7 @@
      "text_as_of": null,
      "units": 428,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4833",
-     "sha256": "446716c2bea7f353d8782e2a257a73d5338418825552634f22e3be63e4408aeb"
+     "sha256": "8d1c5b95a4776ebed6c216e4e251f66fc25ed9284640d7f26228df6e0d836a3e"
     },
     {
      "from": "2020-03-01",
@@ -1403,7 +1412,7 @@
      "text_as_of": null,
      "units": 428,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4896",
-     "sha256": "d13f38773cb6ad44da6a6eb209319ab579ef276b5c99a0b8bdd3e1ee6a1e0f50"
+     "sha256": "a6c795817be641819244be3ab020fc9aeb8a24bd0a79d457689b7b80451e9b1e"
     },
     {
      "from": "2021-01-01",
@@ -1412,7 +1421,7 @@
      "text_as_of": null,
      "units": 428,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/5022",
-     "sha256": "28fefcc44e0bae40c1038b7ebc87be83f16606c67945cc9007003ef06c5edeae"
+     "sha256": "980ebc507b84b6ce8c3975e7bea5af16d9f955be6525935add9a99df26303e95"
     },
     {
      "from": "2024-01-01",
@@ -1421,16 +1430,25 @@
      "text_as_of": null,
      "units": 428,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/5424",
-     "sha256": "180bd501bc9a6280f835dd966d85cad54c7c0479e65048207cc292a4fc100d7b"
+     "sha256": "3b6d092904fdd17f9f58640cf022ecf70d2cebea04e638dc3d8f9a18bad7a067"
     },
     {
      "from": "2025-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 428,
+     "source_url": "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/5487",
+     "sha256": "3e2662f41b5be4147dcf46e713eeffb483f1228e8a699f470e2e857aa4ce669d"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 428,
+     "units": 432,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/211.1",
-     "sha256": "5958481237d6c82aaf3863a289cbdfdf5a3a2c4a5391ce262164345fecf78a77"
+     "sha256": "49fe6ef575094961ac3c23dd5d89c27daa5528d6d770a03c15a0d59005b8b664"
     }
    ]
   },
@@ -2300,7 +2318,7 @@
      "text_as_of": null,
      "units": 9,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/614.61/versions/3433",
-     "sha256": "ff3e96f9cbf011392a92977d5f7be57800ce16698ad83a2f424e1be8cf8afcdd"
+     "sha256": "23d8560d8446e92b62ff3cf398787b62ec460afad5cb375631e690bb01a27be6"
     },
     {
      "from": "2021-01-01",
@@ -2309,7 +2327,7 @@
      "text_as_of": null,
      "units": 9,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/614.61/versions/4993",
-     "sha256": "f40f465e84e537a02796cfeb5741f1006dd7bb1d0a66c1948f5bfa17847df9a1"
+     "sha256": "9022d2bcea6b839704ac9e7e6a0452fbd35a18ebf08742c0fb7d9429e9170dec"
     },
     {
      "from": "2023-01-01",
@@ -2318,7 +2336,7 @@
      "text_as_of": null,
      "units": 9,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/614.61",
-     "sha256": "1a3577e9ff0ba332f74a4b02fb2c7a93e43c500aa210aea52a6605178482f9e1"
+     "sha256": "01e3dd538fdfcc3d8fa1dd28e0866a7173fd9dad888d32da48152c06f66d8f28"
     }
    ]
   },
@@ -2361,7 +2379,7 @@
      "text_as_of": null,
      "units": 17,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/614.81",
-     "sha256": "6de0de35388a42a66f3ca652afd7a054f975d305faceafc62c07f5a2bf46cbad"
+     "sha256": "bfd22659ee6272d747c0728651b36b7b86939026550e1d841fa4410084a1b200"
     }
    ]
   },
@@ -2605,16 +2623,25 @@
      "text_as_of": null,
      "units": 182,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/712.15/versions/3270",
-     "sha256": "d173cce6c296b748fbc89a8e3597e48491ce6ea5d642be8574442641a28b4dbf"
+     "sha256": "b4fdc83e2e88af0bb9d2a76f61239f3ff55c68356cf5611d413d184d9d08d947"
     },
     {
      "from": "2018-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 189,
+     "source_url": "https://bgs.so.ch/api/de/texts_of_law/712.15/versions/4698",
+     "sha256": "c874f9de46411285a37207c8d4d2dd2d8c81bcbb2bfe9279f61d0c3e1cc00e4d"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 189,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/712.15",
-     "sha256": "54c5145c2cd61276d8f380ee01e1d7ed278a62eb7f9013b967d4f7cba8d14294"
+     "sha256": "c629245aaccc68fa63cb3676b162c5f244334fb6efc277eeb90ea24f3aa46776"
     }
    ]
   },
@@ -9274,7 +9301,7 @@
      "text_as_of": null,
      "units": 45,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/733.11/versions/3485",
-     "sha256": "b68b59abcd5f159b119d439052f58ad862bd3f2d59be4a3d3b940d4fff0a8455"
+     "sha256": "1ef002537745aeb86a5c886c5dbffc34e07eb644f17727a5c3d93bdcc48d1e1b"
     },
     {
      "from": "2011-07-01",
@@ -9283,7 +9310,7 @@
      "text_as_of": null,
      "units": 45,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/733.11/versions/3806",
-     "sha256": "4ab3c55e8bf72bca7d9768acfbb92066cbdf0bbd8bb1ec65e4d77aa19a7b727c"
+     "sha256": "3652515cf3471404304b4dd3b22dde4c539d132944ef1bc8aff7668f66ba9287"
     },
     {
      "from": "2012-04-01",
@@ -9292,16 +9319,25 @@
      "text_as_of": null,
      "units": 45,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/733.11/versions/3921",
-     "sha256": "5496e40d216bcec18d67c027aff93f79806d0ec540e798ba982f51f667029b5c"
+     "sha256": "1f222602e8631354d6c683747e9de5beef3b9aec0298ead3d922ab8794057868"
     },
     {
      "from": "2014-04-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 45,
+     "source_url": "https://bgs.so.ch/api/de/texts_of_law/733.11/versions/4301",
+     "sha256": "873fde13089fa1f7e57d86051767633e79e4276a24e9e71ac1de56e63df0df5a"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 45,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/733.11",
-     "sha256": "11838a909c8c88a63465287c8571649bd0bf7161cc69430f8b681d32c84f741c"
+     "sha256": "5576b9a8ee61dbb34aa6ab9bead23b2d3dda3d7e0e6cc6c98315235e57bcebd9"
     }
    ]
   },
@@ -9318,7 +9354,7 @@
      "text_as_of": null,
      "units": 32,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/736.12/versions/3471",
-     "sha256": "c79995b6506ff88b16d293eefd399b58c8d13aee9710898ced5a54736edef5b4"
+     "sha256": "45e6a1d12bce6a34be259a19308bf07a0d857ba73dbb2d71bd15a0c8a3fc4c52"
     },
     {
      "from": "2014-04-01",
@@ -9327,16 +9363,25 @@
      "text_as_of": null,
      "units": 32,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/736.12/versions/4302",
-     "sha256": "8d47b308ff0a8320681a735a795cedf6971a87b6c87e4aa207a8b206a2229716"
+     "sha256": "7e396e284c4274b3e99959b0888cf9f4f70297e8bf7bb3c60ae5da1e9f9ad8d6"
     },
     {
      "from": "2018-03-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 32,
+     "source_url": "https://bgs.so.ch/api/de/texts_of_law/736.12/versions/4712",
+     "sha256": "d86f9bd3561a2a9a32464ca8db07e895ac5b3a1da5839f81a2d97cfac2b0e7f5"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 32,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/736.12",
-     "sha256": "dccc2cbe0f4bc39ece7cb05ecac97305d821df864b22d40aada9b4d37c93440c"
+     "sha256": "ada8a602d2c112a65d7ecb1aad18ff3212933a82a0682e1c00663ed75f26a463"
     }
    ]
   },
@@ -9732,12 +9777,21 @@
    "versions": [
     {
      "from": "1994-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 9,
+     "source_url": "https://bgs.so.ch/api/de/texts_of_law/812.53/versions/3576",
+     "sha256": "5897fa2cb39b44eb2b433effbc575b630020fffff11194dcabe9d0aa541d273b"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 9,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/812.53",
-     "sha256": "8eadbaf93523245cddd286487a9bc570bc35c08023b2308aacff5f39e02e49c1"
+     "sha256": "bc980fca58eced88285363ef973ab78e9d0637984905d10e5e9744173427d18f"
     }
    ]
   },
@@ -9783,12 +9837,21 @@
    "versions": [
     {
      "from": "2002-09-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 25,
+     "source_url": "https://bgs.so.ch/api/de/texts_of_law/812.61/versions/3579",
+     "sha256": "5d3f40529dc6532a0860f97afc48986a5f108051fea554bec31aaf3bafb58883"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 25,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/812.61",
-     "sha256": "e905cde36c23634be666349ca120bd0041855f62a7d5a2ed342a903a547f9175"
+     "sha256": "3841c5fb45749dafdc10154215b367d62d6c29d27862fc9a60942d3b897377b2"
     }
    ]
   },
@@ -11130,7 +11193,7 @@
   {
    "slug": "131-732",
    "short": "BGS 131.732",
-   "title": "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2026",
+   "title": "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2027",
    "url": "https://bgs.so.ch/app/de/texts_of_law/131.732",
    "versions": [
     {
@@ -11140,7 +11203,7 @@
      "text_as_of": null,
      "units": 12,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/4480",
-     "sha256": "c583b594243332bca2ea6f2ac265a47cfa18a63031c8054c5cb5e38671fb9501"
+     "sha256": "f841c326e76af2b3b4c4f813faebcb64b0b69d3b9214f988e23b598fbdc706a3"
     },
     {
      "from": "2017-01-01",
@@ -11149,7 +11212,7 @@
      "text_as_of": null,
      "units": 12,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/4572",
-     "sha256": "06d894afa314029d45e717475d00035c49a831bcd055d847be4e26babe553389"
+     "sha256": "a7572eb201e4a3fd0ef8edf58a812607e1b391569f9085fbff979f2480cc0570"
     },
     {
      "from": "2018-01-01",
@@ -11158,7 +11221,7 @@
      "text_as_of": null,
      "units": 12,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/4682",
-     "sha256": "a6936eee29ce6c7f72e9980d66a44f2d05060de16b258a8edc2abf1524c12d03"
+     "sha256": "a7e7d1bcbfb34f2e51211bfde42cada11f2f41806f133d4acf7f105b25745645"
     },
     {
      "from": "2019-01-01",
@@ -11167,7 +11230,7 @@
      "text_as_of": null,
      "units": 12,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/4797",
-     "sha256": "144a8c3ca4e234127da7628f53be5dc84bcf71ab2254838d8d5eb8b0e824126b"
+     "sha256": "4571a2644053b285196bd8a9fdf7a5a3ac06d91c4d926ab80398550a633f47ff"
     },
     {
      "from": "2020-01-01",
@@ -11176,7 +11239,7 @@
      "text_as_of": null,
      "units": 12,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/4876",
-     "sha256": "a37d6d8aa022543339065f8516343b97132af09b72e86fe32c4b02ad2f6a3a23"
+     "sha256": "051c42e70a9207d0d66d674055b90e62ef0f70b73772d8a150d02fb1c3413f28"
     },
     {
      "from": "2021-01-01",
@@ -11185,7 +11248,7 @@
      "text_as_of": null,
      "units": 13,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/5015",
-     "sha256": "6dc12e56b8f173d70974cceb14955d5aeacc0105c89fde0aca690d36e6a22a30"
+     "sha256": "2b61c19c30241a097aab79c013c62a6b47964aaa7822fae7daca7047ce115b27"
     },
     {
      "from": "2022-01-01",
@@ -11194,7 +11257,7 @@
      "text_as_of": null,
      "units": 13,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/5150",
-     "sha256": "bb08f357970aff98971fd52b9b2b447dfc95ebeb88025e2cfaae4609cd7765a2"
+     "sha256": "88cdfc9d23a7f09d7612a8a583ce7b69aa611f4fdb308a1422d6b758396fb812"
     },
     {
      "from": "2023-01-01",
@@ -11203,7 +11266,7 @@
      "text_as_of": null,
      "units": 13,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/5300",
-     "sha256": "dc7ac45e7890c1d556db272d89b1df2fc2173f187973b598b51104a9b0d844f7"
+     "sha256": "e205ff56077f60147ddda3faa46216feabeee0000992c7506d0466e484c6d1c9"
     },
     {
      "from": "2024-01-01",
@@ -11212,7 +11275,7 @@
      "text_as_of": null,
      "units": 13,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/5426",
-     "sha256": "ebf06940b3ed9a184698791031eebe0f9ff9c083f6ab2fe2a8e9e1fcfd52870a"
+     "sha256": "bed00ebb301873c539fd9d9bdda06dc6ea85fba8415fc4f2263715e2d03ad56b"
     },
     {
      "from": "2025-01-01",
@@ -11221,16 +11284,25 @@
      "text_as_of": null,
      "units": 13,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/5500",
-     "sha256": "9bd57dbe162f2a4b09033d3b94c25e5a5a0bf465b4cf272ee46beaa388ac973c"
+     "sha256": "53b0cfa87a463172c21c2748270245ec082f7ae405ab8156171e6668239a6c59"
     },
     {
      "from": "2026-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 13,
+     "source_url": "https://bgs.so.ch/api/de/texts_of_law/131.732/versions/5596",
+     "sha256": "261dc79f829561934bb532a554b934a8839a2bfafe6cb506e61a5fc2c54c561b"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 13,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/131.732",
-     "sha256": "00573c4bd15602dbf8c74bf9c592f8e8c40829cfca6216568a65c0c29ccf73d6"
+     "sha256": "0799fb73790b877632bbfe83818ca9362abd89b6be668cc0f8eb8ca653d9ab24"
     }
    ]
   },
@@ -11385,7 +11457,7 @@
      "text_as_of": null,
      "units": 46,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/3334",
-     "sha256": "9dbc0c6ca1da02cdd66afa3d620414f50946f16bd6f9b5f0481c5e616f50c884"
+     "sha256": "5fcfd60ce4b9afbc928f9638216e79ffeb1defd4c6497580b16f10c34f14910a"
     },
     {
      "from": "2012-03-01",
@@ -11394,7 +11466,7 @@
      "text_as_of": null,
      "units": 46,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/3927",
-     "sha256": "c60979c6f45ea273a65857e6466e70217fa0e6fee44bebaaa3820e713e19b5e1"
+     "sha256": "d45159973973b0df159adbbd9ab99d012626445ac8b42019b4abb3b0ba712335"
     },
     {
      "from": "2012-07-01",
@@ -11403,7 +11475,7 @@
      "text_as_of": null,
      "units": 48,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/3973",
-     "sha256": "38dcfecf237043174fe3241ddf4eb64074ba7a84ad83d15e4e7c27e87a84b7b9"
+     "sha256": "3d3362ae8eb8bab4133072d5cc7c62fbf2bfcdfa4ade89368976523a9437a9bb"
     },
     {
      "from": "2013-01-01",
@@ -11412,7 +11484,7 @@
      "text_as_of": null,
      "units": 48,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4074",
-     "sha256": "f52308e213807146298592c08a0861c3f27cc19eeb8e346a2ecec400c8847190"
+     "sha256": "617e3c1af86bd9ecf849ba118626f93d3c92ac572cc0108a87c1eb045d188ceb"
     },
     {
      "from": "2014-07-01",
@@ -11421,7 +11493,7 @@
      "text_as_of": null,
      "units": 48,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4291",
-     "sha256": "552eafc55e605e530f9125741243c9f49e53bab36e5ad0bbef9e474d5e3c4869"
+     "sha256": "bd5ee1eb43533759bb02f3d79883798a3138812e80a6a89e0bac1d1ef2111e76"
     },
     {
      "from": "2015-03-01",
@@ -11430,7 +11502,7 @@
      "text_as_of": null,
      "units": 51,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4367",
-     "sha256": "6f2fc567d53d9803ac1aeef90a3d4c0034584997c3c6f8ecceda5546cc97018c"
+     "sha256": "2b7463347e5af11fe1232e3b5182439425fb6091dfa55d76ed6600a949d6fd2d"
     },
     {
      "from": "2016-07-01",
@@ -11439,7 +11511,7 @@
      "text_as_of": null,
      "units": 51,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4533",
-     "sha256": "efa1ce84a8425172d207b72498f7b2b1ba3f50f072ac72866e6ffd61c137c695"
+     "sha256": "dcab20ef925bae29a2f3094d1f0da422c5b71a8b0cbaf5d464913880686a7f25"
     },
     {
      "from": "2017-10-01",
@@ -11448,7 +11520,7 @@
      "text_as_of": null,
      "units": 51,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4634",
-     "sha256": "10aa0afb6793fd5149d52a72a9919533e4e8ed710482bf0ecbe9ff254d45ea78"
+     "sha256": "7ba7c3106e4234dabd1575536ea23d5cad5377f1596fa9e7770d755c88233618"
     },
     {
      "from": "2018-01-01",
@@ -11457,7 +11529,7 @@
      "text_as_of": null,
      "units": 51,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4650",
-     "sha256": "b546a51e0d37e952d175099413156426ca4855654df30c13674f371377dfb9f6"
+     "sha256": "0bf66a9564e7f806598a3c039f326b1939beec8c273d82a10b4e6781a0965c97"
     },
     {
      "from": "2021-11-01",
@@ -11466,16 +11538,25 @@
      "text_as_of": null,
      "units": 51,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/5119",
-     "sha256": "e66ba9a951ceeaa302ef4b64b39020edff75095a64fb24020c70eacedcdc54f2"
+     "sha256": "4e0b140009a211629831278f9bb39dd8e3b28ef05aea452f0b62ce8158c6f96f"
     },
     {
      "from": "2024-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 52,
+     "source_url": "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/5408",
+     "sha256": "3f4d6092db47e775a0a54c6846a7f664dad5d2a5487ccce7ed73556c9562971c"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 52,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/321.3",
-     "sha256": "15964611de31903ef6251c9c03b8cef150b06f00b1f08e5a0f5927ade90f47a3"
+     "sha256": "c39f44a438c78084e500b5e2d749a8ba01808b55a521c003f07ea6a0d9b5a817"
     }
    ]
   },
@@ -12343,7 +12424,7 @@
      "text_as_of": null,
      "units": 165,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/4550",
-     "sha256": "54d81b5bb4978e74e02593746c467b80e9e2185b6b2eb1624b67e5ea76b47ca9"
+     "sha256": "72096c8ca8295c6f1be29a79bd9e4a1de4f317a40adeb5d4a13d0c7405b3853c"
     },
     {
      "from": "2017-10-01",
@@ -12352,7 +12433,7 @@
      "text_as_of": null,
      "units": 166,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/4637",
-     "sha256": "3eb78f6b1064fb836a21db5f902c9c71de7dd3357cbc8cbd58ab2e95e018c332"
+     "sha256": "3d097865e3ad509095a7d4d182478a3b84df24a217af908e3ec7e09ce19bc16b"
     },
     {
      "from": "2018-01-01",
@@ -12361,7 +12442,7 @@
      "text_as_of": null,
      "units": 169,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/4716",
-     "sha256": "1f18c933b3841718faee18b1a6efd57162a0b92c0f84a59809e45a20715cee24"
+     "sha256": "5bb9e66e1a1610ae60f68d412d10445dfd04db4c2dab4f69f7e15820d401a67f"
     },
     {
      "from": "2019-09-01",
@@ -12370,7 +12451,7 @@
      "text_as_of": null,
      "units": 170,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/4838",
-     "sha256": "349d70070edbf109331b77cb32ec05866a696a0820ccbec12fcc606560f1d0b0"
+     "sha256": "340042c2a9ddc782528c4855f370465d6560e7b813e05ef72be1014e162cd612"
     },
     {
      "from": "2019-10-01",
@@ -12379,7 +12460,7 @@
      "text_as_of": null,
      "units": 171,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/4860",
-     "sha256": "32fceaa0df9e9050e1d86b916c0119be172901532f9f6215355bad41d03aac11"
+     "sha256": "2e96b365105ccabee43294221f4f4c0e2afcfcf94e45655f7def2df32f8a61d5"
     },
     {
      "from": "2020-03-01",
@@ -12388,7 +12469,7 @@
      "text_as_of": null,
      "units": 172,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/4897",
-     "sha256": "641c8525c0d12b779d638f662051525eb371ebbdfed425af3f0541d3bd877217"
+     "sha256": "84b33762cff3dd5057fb4333a7c0c5b3c492624da6bb32c2ce144796d8d36744"
     },
     {
      "from": "2021-03-01",
@@ -12397,7 +12478,7 @@
      "text_as_of": null,
      "units": 174,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5048",
-     "sha256": "b9aac8b2b3fc516b0c48892b1912a7a452495844edc08de1ca7d46f7788f1080"
+     "sha256": "eb8d9695f1020b6412b886f277e41933add0124909fc453792774758b0c674ca"
     },
     {
      "from": "2021-08-01",
@@ -12406,7 +12487,7 @@
      "text_as_of": null,
      "units": 174,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5089",
-     "sha256": "acc032642086743c9cd19e036b42a5bde5b3aa7e4998434104ff40043978c280"
+     "sha256": "bf9322c6c6ee75ffb1d8c0ca5d1fc60d9b8c43dbfc5f27693b1e9609c126f1f7"
     },
     {
      "from": "2022-07-01",
@@ -12415,7 +12496,7 @@
      "text_as_of": null,
      "units": 175,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5186",
-     "sha256": "36b080b248f3d249eebf2fd7b2f1385f2188c37a957f48f294174d8481d3bc4f"
+     "sha256": "c455ef8c911d643b42a47606d0709b337c32e68ebde8ecaf5574130abc0d3968"
     },
     {
      "from": "2024-01-01",
@@ -12424,7 +12505,7 @@
      "text_as_of": null,
      "units": 175,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5315",
-     "sha256": "fdd71b4d9337f8df6c5e666ef3a86fb7506fa3917a36a63566135bd4900d752a"
+     "sha256": "e5a2678baa69e9a4d6041a30cb4eff8dd7bcca03b57e482f846811ac98002dca"
     },
     {
      "from": "2024-04-01",
@@ -12433,7 +12514,7 @@
      "text_as_of": null,
      "units": 175,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5431",
-     "sha256": "87959287ae66346f2aab2e1c13f293050983b58aef131a7ce352e6cd3f4a9864"
+     "sha256": "30f9a551f60d284120e610414c9c5daf863e3bf8ad080c434ad7464444f1b007"
     },
     {
      "from": "2024-07-01",
@@ -12442,7 +12523,7 @@
      "text_as_of": null,
      "units": 176,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5434",
-     "sha256": "aa56d3a0ad037a2f74cf271fe075a046899722603eb8b62f16c2f8e0b91d907d"
+     "sha256": "c4be57547953e78169279c8b5d9187f9a18c0e82cb633b8bac44235a9b037521"
     },
     {
      "from": "2025-01-01",
@@ -12451,7 +12532,7 @@
      "text_as_of": null,
      "units": 176,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5527",
-     "sha256": "54d69ed5fa38cae5d5560d09c9758cdbf512554664b5b89353e052fcce72beb6"
+     "sha256": "f26c57f7c9a7829f65c6f35eb89b4c5a0a55fa876e7ce0d32209645bfae32e12"
     },
     {
      "from": "2026-01-01",
@@ -12460,16 +12541,25 @@
      "text_as_of": null,
      "units": 182,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5605",
-     "sha256": "87acd8d3722dc3c6b656073884f1ca0a05269ff9e2fca2256618ac1b0866baff"
+     "sha256": "72363461979c57cf6ce925ee2a9992a66a345bab0d0eb2fcdcdb2fbc2b170965"
     },
     {
      "from": "2026-03-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 183,
+     "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5606",
+     "sha256": "f4a8b0e09ebd4e1fa0b227e6f23a27ea48ac4e9dbc691868a87bef5c78fb8a1f"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
-     "units": 183,
+     "units": 193,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/615.11",
-     "sha256": "8579d9f4fe9cdf6abd4c2baf892795304619c2d7ff16830586285d97b6d25004"
+     "sha256": "271eb5b0dda3b279af1c7d3e9faecc58ee07b1c29a209714d27793636eb5ad3d"
     }
    ]
   },
@@ -13203,16 +13293,25 @@
      "text_as_of": null,
      "units": 111,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/926.711/versions/4025",
-     "sha256": "882965e3f85cb4bb51fe9bdca20aa192a3ebb8e7b3f93eef743e3018572aaaa0"
+     "sha256": "22d198b3402d161ad9ca5d3133ea60631418f957a89ee2b8289e71a2b11aad73"
     },
     {
      "from": "2017-10-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 111,
+     "source_url": "https://bgs.so.ch/api/de/texts_of_law/926.711/versions/4616",
+     "sha256": "a7a4181d18cc333cf02ad3f79865d22d628c6b51998239c5eaffdb5ac91bc709"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 111,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/926.711",
-     "sha256": "bacf030af251a0ac0162dc2b40a0b5945fc54285649065162543a071f681ba1b"
+     "sha256": "d0dc912da7febecc59a37a899ee8bc1dab2658bb33eef5ec0a4a1fed5f2e79c9"
     }
    ]
   },
@@ -13230,6 +13329,40 @@
      "units": 16,
      "source_url": "https://bgs.so.ch/api/de/texts_of_law/943.11",
      "sha256": "55ec8b35b8af467e465e424ac17fc76748fd1654cb7f4f1f157abf3c88c7a94b"
+    }
+   ]
+  },
+  {
+   "slug": "614-63-motorfahrzeug-und-schiffssteuergesetz",
+   "short": "Motorfahrzeug- und Schiffssteuergesetz",
+   "title": "Gesetz über die Motorfahrzeug- und Schiffssteuer",
+   "url": "https://bgs.so.ch/app/de/texts_of_law/614.63",
+   "versions": [
+    {
+     "from": "2027-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 31,
+     "source_url": "https://bgs.so.ch/api/de/texts_of_law/614.63",
+     "sha256": "d29a2d7bc37e436deb1741f2f6fcee1becff545dbdae1e656c28d5809274b7e2"
+    }
+   ]
+  },
+  {
+   "slug": "614-64-strassenverkehrsamtsverordnung-svav",
+   "short": "Strassenverkehrsamtsverordnung, SVAV",
+   "title": "Verordnung zum Gesetz über die Motorfahrzeug- und Schiffssteuer",
+   "url": "https://bgs.so.ch/app/de/texts_of_law/614.64",
+   "versions": [
+    {
+     "from": "2027-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 13,
+     "source_url": "https://bgs.so.ch/api/de/texts_of_law/614.64",
+     "sha256": "3f898e0608d4713a1e2b0a40d65ff6b439c28c8524b38bd85ae26b89b130d50a"
     }
    ]
   }
